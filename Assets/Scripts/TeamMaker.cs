@@ -37,6 +37,9 @@ public class TeamMaker : MonoBehaviour
     public GameObject backCharacterInfoUI;
     public GameObject warnPopUpUI;
 
+    // 프리즘 필수 참전 관련 후가
+    public GameObject prismPopUp;
+
     Color zero = new Color(1f, 1f, 1f, 0f); // 투명색
     Color one = new Color(1f, 1f, 1f, 1f); // 이미지 보이게
 
@@ -157,6 +160,16 @@ public class TeamMaker : MonoBehaviour
         {
             Debug.LogWarning("프론트 캐릭터는 최소 1명 필요합니다.");
             warnPopUpUI.SetActive(true);
+            return;
+        }
+
+        // 보스전 프리즘 필수 참전을 위해 추가
+        if ((GameManager.instance.currentQuest == GameManager.Quest.Chapter6_0 
+            || GameManager.instance.currentQuest == GameManager.Quest.Chapter6_1)
+            && !IsContainPrism())
+        {
+            Debug.LogWarning("프리즘을 반드시 출전시켜야 합니다.");
+            prismPopUp.SetActive(true);
             return;
         }
 
@@ -310,9 +323,29 @@ public class TeamMaker : MonoBehaviour
         }
     }
 
+    // 보스전에서 프리즘 필수 참전을 위해 추가, 현재 편성된 조합에 프리즘이 있는지 검사한다. 
+    // 반환값은 bool
+    bool IsContainPrism()
+    {
+        bool isContainPrism = false;
+
+        foreach (CharacterData c in result.front)
+        {
+            if (c.character == CharacterData.Character.Prism)
+            {
+                isContainPrism = true;
+                break;
+            }
+        }
+
+        return isContainPrism;
+    }
+
     public void OKButton()
     {
         warnPopUpUI.SetActive(false);
+        prismPopUp.SetActive(false);
+
     }
 
     public class Team

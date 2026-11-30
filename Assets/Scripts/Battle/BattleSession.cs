@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class BattleSession : MonoBehaviour
 {
@@ -53,6 +54,13 @@ public class BattleSession : MonoBehaviour
     public GameObject enemyClaner;
     public GameObject escUI; // 추가
     public SkillCoolTimeIcon skillCoolTimeUI; // 추가
+    public GameObject Spawner; // 추가
+
+    [Header("UI")]
+    public GameObject timeText; // 시간초
+    public GameObject sleepStack; // 악몽스택
+    public GameObject boosHPBar; // 보스 체력바
+    public GameObject goodNightEffect; // 스택 4 도달시 보이는 수면 이펙트
 
     public PoolManager pool;
     void Awake()
@@ -63,7 +71,35 @@ public class BattleSession : MonoBehaviour
 
     // 팀 데이터를 받도록 수정함 이에 맞게 UI도 수정할 필요가 있다.
     public void BattleStart(TeamMaker.Team team)
-    {   
+    {
+        // 보스전을 위한 UI 오브젝트 추가
+        if (!GameManager.instance.isBossBattle)
+        {
+            timeText.SetActive(true);
+            sleepStack.SetActive(false);
+            boosHPBar.SetActive(false);
+            goodNightEffect.SetActive(false);
+        }
+        else if (GameManager.instance.isBossBattle)
+        {
+            timeText.SetActive(false);
+            boosHPBar.SetActive(true);
+            goodNightEffect.SetActive(false);
+
+            // 추가
+            if (BossBattleController.instance.rielPhase1 || BossBattleController.instance.rielPhase2)
+            {
+                Spawner.SetActive(false);
+                sleepStack.SetActive(true);
+            }
+            else
+            {
+                Spawner.SetActive(true);
+                sleepStack.SetActive(false);
+            }
+        }
+
+
         teamData = team.front; // 추가
         backData = team.back; // 추가
         AudioManager.instance.PlayBgm(false); // 배경음악 추가
@@ -122,6 +158,16 @@ public class BattleSession : MonoBehaviour
 
         hud.Icon_Init(); // 추가
 
+
+        // 보스전을 위한 추가
+        if (GameManager.instance.isBossBattle)
+        {
+            if (BossBattleController.instance.rielPhase1 || BossBattleController.instance.rielPhase2)
+            {
+                BossBattleController.instance.StartRielBattle();
+            }
+        }
+
         Resume();
 
     }
@@ -130,12 +176,16 @@ public class BattleSession : MonoBehaviour
     {
         if (!isLive) return;
         
-        gameTime += Time.deltaTime;
-        if (gameTime > maxGameTime)
+        if (!GameManager.instance.isBossBattle)
         {
-            gameTime = maxGameTime;
-            GameClear();
+            gameTime += Time.deltaTime;
+            if (gameTime > maxGameTime)
+            {
+                gameTime = maxGameTime;
+                GameClear();
+            }
         }
+        
 
         // 숫자키를 누르면 슬롯 변경, 1 적은 수로!
         if (Input.GetKeyDown(KeyCode.Alpha1))
@@ -272,13 +322,21 @@ public class BattleSession : MonoBehaviour
         // 필살기 관련 추가
         if (isEmpathy)
         {
-            bondCount++;
+            //bondCount++;
+            // 보스전으로 인한 수정: 함수 호출
+            UpBondCount(1);
             isEmpathy = false;
         }
         currentKillCountForBond = 0;
 
         currentSlotNum = slotIdx;
         ApplyCurrentSlot();
+    }
+
+    // 보스전을 위한 분리: 유대치 상승
+    public void UpBondCount(int count)
+    {
+        bondCount += count;
     }
 
     // 현재 홀드중인 캐릭터의 스킬 실행을 담당한다.
@@ -386,6 +444,8 @@ public class BattleSession : MonoBehaviour
         UpExp();
     }
 
+    
+
     public void UpExp()
     {
         if (!isLive) return;
@@ -400,23 +460,47 @@ public class BattleSession : MonoBehaviour
             popup.Show();
             currentExp = 0;
         }
+    }
 
-        
+    // 리엘 보스전을 위해 추가: 경험치가 아닌 레벨을 1 올려주는 함수
+    public void UPLevel()
+    {
+        if (!isLive) return;
 
+        currentLevel++;
+        LevelUpStats();
+        popup.Show();
+        //currentExp = 0;
     }
 
     public void LevelUpStats()
+    {
+        // 리엘 보스전을 위해 수정
+        HealAllCharacter();
+
+        foreach (CharacterRuntimeState c in teamRuntimeState)
+        {
+            //if (c.currentHp != c.originCharacterData.maxHealth)
+            //    c.currentHp += c.originCharacterData.maxHealth * 0.1f;
+            c.currentPower *= 1.20f;
+            c.currentSpeed *= 1.20f;
+
+            // 보스전을 위해 추가
+            c.beforeSpeed *= 1.20f;
+        }
+
+        activeCharacterController.ApplyCharacter(teamRuntimeState[currentSlotNum]);
+        ApplyStatsAllExecutors();
+    }
+
+    // 리엘 보스전을 위해 추가: 체력 회복을 별도 함수로 분리함.
+    public void HealAllCharacter()
     {
         foreach (CharacterRuntimeState c in teamRuntimeState)
         {
             if (c.currentHp != c.originCharacterData.maxHealth)
                 c.currentHp += c.originCharacterData.maxHealth * 0.1f;
-            c.currentPower *= 1.20f;
-            c.currentSpeed *= 1.20f;
         }
-
-        activeCharacterController.ApplyCharacter(teamRuntimeState[currentSlotNum]);
-        ApplyStatsAllExecutors();
     }
 
     // 레벨업시 모든 스킬 실행자에게도 스탯 반영
@@ -616,5 +700,36 @@ public class BattleSession : MonoBehaviour
 
         yield return waitForFixed;
         enemyClaner.SetActive(false);
+    }
+
+
+    // 리엘 보스전을 위한 추가
+    // 수면 효과 이펙트 활성화 및 플레이어 속도 느리게
+    public void ShowGoodNightEffect()
+    {
+        goodNightEffect.SetActive(true);
+
+        // 플레이어 속도 느리게, 모든 캐릭터의 현재 속도를 저장함 및 현재 속도를 늦춤
+        foreach (CharacterRuntimeState s in teamRuntimeState)
+        {
+            //s.beforeSpeed = s.currentSpeed;
+            s.currentSpeed *= 0.5f;
+        }
+
+        activeCharacterController.ApplyCharacter(teamRuntimeState[currentSlotNum]);
+    }
+
+    // 수면효과 이펙트 비활성화 및 플레이어 속도 원상복구
+    public void HideGoodNightEffect()
+    {
+        goodNightEffect.SetActive(false);
+
+        // 플레이어 속도 원상 복구
+        foreach (CharacterRuntimeState s in teamRuntimeState)
+        {
+            s.currentSpeed = s.beforeSpeed;
+        }
+
+        activeCharacterController.ApplyCharacter(teamRuntimeState[currentSlotNum]);
     }
 }

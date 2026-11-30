@@ -3,7 +3,8 @@ using UnityEngine.UI;
 
 public class HUD : MonoBehaviour
 {
-    public enum DataType { Level, Exp, KillCount, Time, MainHp, SubHp0, SubHp1, SubHp2, Icon }
+    // 보스 체력 추가, 악몽스택 추가
+    public enum DataType { Level, Exp, KillCount, Time, MainHp, SubHp0, SubHp1, SubHp2, Icon, BossHp, SleepStackText }
     public DataType type;
     Text myText;
     Slider mySlider;
@@ -57,6 +58,16 @@ public class HUD : MonoBehaviour
                 float ch2_MaxHp = BattleSession.instance.teamData[2].maxHealth;
                 float ch2_CurHp = BattleSession.instance.teamRuntimeState[2].currentHp;
                 mySlider.value = ch2_CurHp / ch2_MaxHp;
+                break;
+
+            // 보스전을 위한 추가
+            case DataType.BossHp:
+                float maxHp = BossBattleController.instance.riel.maxHealth;
+                float hp = BossBattleController.instance.riel.health;
+                mySlider.value = hp / maxHp;
+                break;
+            case DataType.SleepStackText:
+                myText.text = string.Format("x {0:D2}", BossBattleController.instance.sleepStack);
                 break;
         }
     }

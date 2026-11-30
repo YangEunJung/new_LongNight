@@ -1,22 +1,10 @@
 fileFormatVersion: 2
-guid: dbfab18d8b04d0e44bb2b5d81a6b5453
+guid: ba4efb4ae61ef064b9c6a27b4c942620
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8894226360713359793
-    second: KakaoTalk_20260831_214717662_03_0
-  - first:
-      213: -4200310234215090704
-    second: KakaoTalk_20260831_214717662_03_1
-  - first:
-      213: 638309854317137187
-    second: KakaoTalk_20260831_214717662_03_2
-  - first:
-      213: -3499811543772744837
-    second: KakaoTalk_20260831_214717662_03_3
-  - first:
-      213: 6491890374870421174
-    second: KakaoTalk_20260831_214717662_03_4
+      213: -4497044989965407134
+    second: KakaoTalk_20261120_225013152_02_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -63,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 256
+  spritePixelsToUnits: 20
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -84,10 +72,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 1024
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -138,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: master
+      name: KakaoTalk_20261120_225013152_02_0
       rect:
         serializedVersion: 2
-        x: 364
-        y: 0
-        width: 831
-        height: 1640
+        x: 2
+        y: 4
+        width: 12
+        height: 13
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -153,30 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1b13c3e50c3ae6b70800000000000000
-      internalID: 8894226360713359793
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: riel
-      rect:
-        serializedVersion: 2
-        x: 1400
-        y: 41
-        width: 598
-        height: 1314
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6becde286e3d71a50800000000000000
-      internalID: 6491890374870421174
+      spriteID: 26c692278694791c0800000000000000
+      internalID: -4497044989965407134
       vertices: []
       indices: 
       edges: []
@@ -185,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 76702a7439b71d245b6fef130b0a8d89
+    spriteID: bfc39a1e51126c14e86bc5aba9e09de1
     internalID: 0
     vertices: []
     indices: 
@@ -195,11 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      KakaoTalk_20260831_214717662_03_1: -4200310234215090704
-      KakaoTalk_20260831_214717662_03_2: 638309854317137187
-      KakaoTalk_20260831_214717662_03_3: -3499811543772744837
-      master: 8894226360713359793
-      riel: 6491890374870421174
+      KakaoTalk_20261120_225013152_02_0: -4497044989965407134
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

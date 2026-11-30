@@ -4,9 +4,9 @@ using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
-    Rigidbody2D rigid;
-    SpriteRenderer spriteRenderer;
-    Collider2D col;
+    public Rigidbody2D rigid;
+    public SpriteRenderer spriteRenderer;
+    public Collider2D col;
     public Rigidbody2D target; // 플레이어, 인스펙터로 넣어줌
 
     public float speed;
@@ -16,28 +16,32 @@ public class Enemy : MonoBehaviour
 
     public float currentSpeed; // 추가
 
+    public bool haveToTurn; // 추가
+
     public int monsterID;
 
     public RuntimeAnimatorController[] animController; // 인스펙터로 적 애니메이션 컨트롤러 삽입
-    Animator animator;
+    public Animator animator;
     WaitForSeconds wait;
     bool isHit;
 
-    void OnEnable()
+    public virtual void OnEnable()
     {
         isLive = true;
         target = BattleSession.instance.activeCharacterController.GetComponent<Rigidbody2D>();
 
         col.enabled = true;
         rigid.simulated = true;
-        spriteRenderer.sortingOrder = 2;
+        spriteRenderer.sortingOrder = 3;
         animator.SetBool("Dead", false);
+
+        haveToTurn = false;
     }
     void Awake()
     {
         rigid = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
-        spriteRenderer = GetComponent<SpriteRenderer>();
+        spriteRenderer = GetComponentInChildren<SpriteRenderer>(true);
         wait = new WaitForSeconds(0.3f);
         
         animator = GetComponent<Animator>();
@@ -57,10 +61,24 @@ public class Enemy : MonoBehaviour
     {
         if (!isLive) return;
 
-        spriteRenderer.flipX = rigid.position.x > target.position.x;
+        // 보스전으로 인한 수정
+        bool newDirection = rigid.position.x > target.position.x;
+
+        if (newDirection != haveToTurn)
+        {
+            haveToTurn = newDirection;
+            UpdateFacing();
+        }
     }
 
-    
+    // 보스전을 위해 추가, 회전 함수 별도로 작성
+    public virtual void UpdateFacing()
+    {
+        spriteRenderer.flipX = haveToTurn;
+    }
+
+
+
     public void Init(SpawnData data)
     {
         speed = data.speed;
@@ -82,6 +100,7 @@ public class Enemy : MonoBehaviour
         }
 
         health -= collision.GetComponent<Bullet>().damage;
+        OnDamaged(); // 추가
         isHit = true;
         StartCoroutine("KnockBack");// 넉백
 
@@ -95,19 +114,31 @@ public class Enemy : MonoBehaviour
         }
         else // 사망
         {
-            isLive = false;
-            BattleSession.instance.OnEnemyKilled(this);
-
-            // 사운드
-            AudioManager.instance.PlaySfx(AudioManager.SFX.Dead); // temp
-
-            col.enabled = false;
-            rigid.simulated = false;
-            spriteRenderer.sortingOrder = 1;
-            animator.SetBool("Dead", true);
-            //gameObject.SetActive(false); 애니메이터가 실행하도록 지움
+            HandleDeath();
         }
 
+    }
+
+    // 보스전 체력을 위해 추가: 레벨업을 통과한 구간 당 하나씩 처리하도록 하기 위함.
+    protected virtual void OnDamaged()
+    {
+
+    }
+
+    // 보스전을 위해 분기 추가: 사망시 다루는 함수
+    public virtual void HandleDeath()
+    {
+        isLive = false;
+        BattleSession.instance.OnEnemyKilled(this);
+
+        // 사운드
+        AudioManager.instance.PlaySfx(AudioManager.SFX.Dead); // temp
+
+        col.enabled = false;
+        rigid.simulated = false;
+        spriteRenderer.sortingOrder = 1;
+        animator.SetBool("Dead", true);
+        //gameObject.SetActive(false); 애니메이터가 실행하도록 지움
     }
 
     void OnCollisionStay2D(Collision2D collision)

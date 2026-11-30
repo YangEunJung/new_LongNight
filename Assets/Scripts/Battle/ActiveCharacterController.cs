@@ -88,7 +88,7 @@ public class ActiveCharacterController : MonoBehaviour
         }
     }
 
-    IEnumerator DeadRoutine()
+    public IEnumerator DeadRoutine()
     {
         isDeathRoutineRunning = true;
 
