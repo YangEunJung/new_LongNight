@@ -146,7 +146,10 @@ public class BattleSession : MonoBehaviour
         {
             backRuntimeState = new CharacterRuntimeState(backData);
         }
-        
+
+        // 플레이어 캐릭터 위치 초기화 코드 추가
+        activeCharacterController.rigid.position = Vector3.zero;
+
 
         InitAllSkillExecutors();
 
@@ -615,6 +618,10 @@ public class BattleSession : MonoBehaviour
         Time.timeScale = 1f; // 추가
 
         gameOverUI.SetActive(false);
+
+        // 보스전을 위한 추가
+        if(GameManager.instance.isBossBattle)
+            BossBattleController.instance.ResetForRetry();
 
         GameManager.instance.isBattle = false;
         GameManager.instance.StartTeamMaking();

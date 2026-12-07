@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 4698fdcfe2a9a564a931cb31de428b8c
+guid: c28d0d123d9eac14284a0c153ae84521
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8967997053019027877
-    second: Text & Name Box_0
-  - first:
-      213: -1348584836771518290
-    second: Text & Name Box_1
-  - first:
-      213: -2395545953400940462
-    second: Text & Name Box_2
+      213: 2790727830183086039
+    second: "\uD504\uC7A5\uC57C_\uBCBD\uB3CC\uC9D1_\uBC24 1_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -43,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -81,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -132,57 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Text & Name Box_0
+      name: "\uD504\uC7A5\uC57C_\uBCBD\uB3CC\uC9D1_\uBC24 1_0"
       rect:
         serializedVersion: 2
         x: 0
-        y: 186
-        width: 145
-        height: 145
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5a9f2f32ec9b47c70800000000000000
-      internalID: 8967997053019027877
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Text & Name Box_1
-      rect:
-        serializedVersion: 2
-        x: 105
-        y: 290
-        width: 438
-        height: 61
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ea861ce6c3dd84de0800000000000000
-      internalID: -1348584836771518290
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Text & Name Box_2
-      rect:
-        serializedVersion: 2
-        x: 51
         y: 0
-        width: 1106
-        height: 276
+        width: 297
+        height: 167
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -191,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2589964c5af41ced0800000000000000
-      internalID: -2395545953400940462
+      spriteID: 7d70cd6fc28aab620800000000000000
+      internalID: 2790727830183086039
       vertices: []
       indices: 
       edges: []
@@ -211,9 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Text & Name Box_0: 8967997053019027877
-      Text & Name Box_1: -1348584836771518290
-      Text & Name Box_2: -2395545953400940462
+      "\uD504\uC7A5\uC57C_\uBCBD\uB3CC\uC9D1_\uBC24 1_0": 2790727830183086039
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

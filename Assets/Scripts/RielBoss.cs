@@ -52,6 +52,7 @@ public class RielBoss : Enemy
         col.enabled = true;
         rigid.simulated = true;
 
+        spriteRenderer.sortingOrder = 11;
         animator.SetBool("Dead", false);
 
         // 추가
@@ -121,7 +122,7 @@ public class RielBoss : Enemy
 
         col.enabled = false;
         rigid.simulated = false;
-        spriteRenderer.sortingOrder = 1;
+        spriteRenderer.sortingOrder = 11;
         animator.SetBool("Dead", true);
         //gameObject.SetActive(false); 애니메이터가 실행하도록 지움
 

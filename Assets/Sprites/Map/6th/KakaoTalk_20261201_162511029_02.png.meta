@@ -1,13 +1,16 @@
 fileFormatVersion: 2
-guid: 8e7868d512f8d544086969345f8608eb
+guid: 45385b0c521469540a3249493cc9b51b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4829984472804469914
-    second: Longer Selection Box Idel_0
+      213: 3158580838664116077
+    second: KakaoTalk_20261201_162511029_02_0
   - first:
-      213: 905588917654679135
-    second: Longer Selection Box Idel_1
+      213: 9219567103295476884
+    second: KakaoTalk_20261201_162511029_02_1
+  - first:
+      213: 8893991495751569774
+    second: KakaoTalk_20261201_162511029_02_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -40,7 +43,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -54,7 +57,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -78,7 +81,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -129,45 +132,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Longer Selection Box Idel_0
+      name: bunsu_flower
       rect:
         serializedVersion: 2
         x: 0
-        y: 16
-        width: 42
-        height: 46
+        y: 484
+        width: 289
+        height: 266
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 66356db56b278fcb0800000000000000
-      internalID: -4829984472804469914
+      spriteID: d671ee2b98885db20800000000000000
+      internalID: 3158580838664116077
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Longer Selection Box Idel_1
+      name: bunsu
       rect:
         serializedVersion: 2
-        x: 25
-        y: 0
-        width: 717
-        height: 79
+        x: 478
+        y: 530
+        width: 290
+        height: 220
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f5e6655925c419c00800000000000000
-      internalID: 905588917654679135
+      spriteID: 494ddcede6b72ff70800000000000000
+      internalID: 9219567103295476884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: castle
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 47
+        width: 260
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e611e9b942ecd6b70800000000000000
+      internalID: 8893991495751569774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunsu_down
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 490
+        width: 290
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69b09177ffa9af34893a0ffa98bdb059
+      internalID: -656122760
       vertices: []
       indices: 
       edges: []
@@ -176,7 +223,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 448f61d3f841dc94a8f7cf50511c76b4
     internalID: 0
     vertices: []
     indices: 
@@ -186,8 +233,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Longer Selection Box Idel_0: -4829984472804469914
-      Longer Selection Box Idel_1: 905588917654679135
+      bunsu: 9219567103295476884
+      bunsu_down: -656122760
+      bunsu_flower: 3158580838664116077
+      castle: 8893991495751569774
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

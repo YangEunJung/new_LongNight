@@ -1,28 +1,43 @@
 fileFormatVersion: 2
-guid: 26719ce02b4762f499c3dcd86052f2d6
+guid: 3537dc0ccf2fe7d4cb8be20eec3e2779
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8875762052967859312
-    second: E1_0
+      213: 8335055846785575183
+    second: whiteHollStart_0
   - first:
-      213: -4691256479037729473
-    second: E1_1
+      213: -6283785803574482133
+    second: whiteHollStart_1
   - first:
-      213: 4943730599641982844
-    second: E1_2
+      213: -6815355496291083896
+    second: whiteHollStart_2
   - first:
-      213: -8741997412595572899
-    second: E1_3
+      213: -2396438459243793069
+    second: whiteHollStart_3
   - first:
-      213: 8357417680466147065
-    second: E1_4
+      213: -3584655362402282510
+    second: whiteHollStart_4
   - first:
-      213: -8012434256919926668
-    second: E1_5
+      213: -4926650720925519644
+    second: whiteHollStart_5
   - first:
-      213: -8265226305145938307
-    second: E1_6
+      213: 6502569766671238386
+    second: whiteHollStart_6
+  - first:
+      213: 7386968156446248621
+    second: whiteHollStart_7
+  - first:
+      213: 3903453257141670585
+    second: whiteHollStart_8
+  - first:
+      213: 5090059516213336433
+    second: whiteHollStart_9
+  - first:
+      213: -1538606137041892190
+    second: whiteHollStart_10
+  - first:
+      213: -291575840803964594
+    second: whiteHollStart_11
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -90,7 +105,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 1024
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -144,101 +159,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: E1_0
-      rect:
-        serializedVersion: 2
-        x: 5
-        y: 623
-        width: 182
-        height: 98
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0748a06bf8a0d2b70800000000000000
-      internalID: 8875762052967859312
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: chair
-      rect:
-        serializedVersion: 2
-        x: 198
-        y: 534
-        width: 180
-        height: 90
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f35d4b0761f45eeb0800000000000000
-      internalID: -4691256479037729473
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: E1_2
-      rect:
-        serializedVersion: 2
-        x: 200
-        y: 624
-        width: 176
-        height: 97
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c77a3e099c8ab9440800000000000000
-      internalID: 4943730599641982844
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: E1_3
-      rect:
-        serializedVersion: 2
-        x: 383
-        y: 527
-        width: 338
-        height: 194
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d5f5bda9baf2ea680800000000000000
-      internalID: -8741997412595572899
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: E1_4
+      name: whiteHollStart_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 239
-        width: 577
-        height: 370
+        y: 0
+        width: 120
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -247,20 +174,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9f6f0c3d9138bf370800000000000000
-      internalID: 8357417680466147065
+      spriteID: f0962b2b1211ca370800000000000000
+      internalID: 8335055846785575183
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: E1_5
+      name: whiteHollStart_1
       rect:
         serializedVersion: 2
-        x: 3
-        y: 95
-        width: 142
-        height: 220
+        x: 133
+        y: 0
+        width: 120
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -269,20 +196,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 478ed1abe7d1ec090800000000000000
-      internalID: -8012434256919926668
+      spriteID: b2bec45ca128bc8a0800000000000000
+      internalID: -6283785803574482133
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: E1_6
+      name: whiteHollStart_2
       rect:
         serializedVersion: 2
-        x: 154
-        y: 95
-        width: 125
-        height: 188
+        x: 260
+        y: 0
+        width: 120
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -291,8 +218,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d7edf8d67740c4d80800000000000000
-      internalID: -8265226305145938307
+      spriteID: 8895091194efa61a0800000000000000
+      internalID: -6815355496291083896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whiteHollStart_3
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 0
+        width: 120
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35570be0be32ebed0800000000000000
+      internalID: -2396438459243793069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whiteHollStart_4
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 0
+        width: 120
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f310d1b0feb04ec0800000000000000
+      internalID: -3584655362402282510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whiteHollStart_5
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 0
+        width: 120
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0ffc6954501abb0800000000000000
+      internalID: -4926650720925519644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whiteHollStart_6
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 0
+        width: 120
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f442ad20c4cd3a50800000000000000
+      internalID: 6502569766671238386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whiteHollStart_7
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 120
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9519807675307444aa00b53dae4fd68
+      internalID: 7386968156446248621
       vertices: []
       indices: 
       edges: []
@@ -301,7 +338,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 68d8265d530931c47b3f21f878fef877
+    spriteID: c8b91c95bcb1f9145ae51269cf1dd263
     internalID: 0
     vertices: []
     indices: 
@@ -309,15 +346,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":120.0,"y":128.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":10.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      E1_0: 8875762052967859312
-      E1_2: 4943730599641982844
-      E1_3: -8741997412595572899
-      E1_4: 8357417680466147065
-      E1_5: -8012434256919926668
-      E1_6: -8265226305145938307
-      chair: -4691256479037729473
+      whiteHollStart_0: 8335055846785575183
+      whiteHollStart_1: -6283785803574482133
+      whiteHollStart_2: -6815355496291083896
+      whiteHollStart_3: -2396438459243793069
+      whiteHollStart_4: -3584655362402282510
+      whiteHollStart_5: -4926650720925519644
+      whiteHollStart_6: 6502569766671238386
+      whiteHollStart_7: 7386968156446248621
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

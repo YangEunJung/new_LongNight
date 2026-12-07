@@ -242,7 +242,8 @@ public class GameManager : MonoBehaviour
     {
         // 보스전으로 인한 추가
         isBossBattle =
-        currentQuest == Quest.Chapter6_0;
+            currentQuest == Quest.Chapter6_0 ||
+            currentQuest == Quest.Chapter6_1;
 
         isTeamMaking = false;
         isBattle = true;

@@ -15,6 +15,7 @@ public class ActiveCharacterController : MonoBehaviour
 
     public float moveSpeed;
     public bool isDashing; // 프리즘을 위해 추가
+    public bool isBeingPulled; // 보스전을 위해 추가
 
     public CharacterRuntimeState currentState;
 
@@ -33,7 +34,7 @@ public class ActiveCharacterController : MonoBehaviour
     {
         if (!BattleSession.instance.isLive) return;
         if (currentState != null && currentState.isDead) return;
-        if (isDashing) return; //  대쉬 중일 땐 일반 이동 제한
+        if (isDashing || isBeingPulled) return; //  대쉬 중일 땐 일반 이동 제한
 
         inputVec.x = Input.GetAxisRaw("Horizontal");
         inputVec.y = Input.GetAxisRaw("Vertical");
@@ -49,7 +50,7 @@ public class ActiveCharacterController : MonoBehaviour
     {
         if (!BattleSession.instance.isLive) return;
         if (currentState != null && currentState.isDead) return;
-        if (isDashing) return; //  대쉬 중일 땐 일반 이동 제한
+        if (isDashing || isBeingPulled) return; //  대쉬 중일 땐 일반 이동 제한
 
         Vector2 nextVec = inputVec.normalized * Time.fixedDeltaTime * moveSpeed; 
         rigid.MovePosition(rigid.position + nextVec);
@@ -88,6 +89,14 @@ public class ActiveCharacterController : MonoBehaviour
         }
     }
 
+    public void Die()
+    {
+        if (currentState == null || currentState.isDead || isDeathRoutineRunning)
+            return;
+
+        StartCoroutine(DeadRoutine());
+    }
+
     public IEnumerator DeadRoutine()
     {
         isDeathRoutineRunning = true;
@@ -103,4 +112,13 @@ public class ActiveCharacterController : MonoBehaviour
         isDeathRoutineRunning = false;
     }
 
+    // 보스전을 위한 추가
+    public void SetIsBeingPulled(bool value)
+    {
+        isBeingPulled = value;
+        if (value)
+        {
+            inputVec = Vector2.zero;
+        }
+    }
 }

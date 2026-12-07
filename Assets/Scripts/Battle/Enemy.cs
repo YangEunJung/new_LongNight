@@ -32,7 +32,7 @@ public class Enemy : MonoBehaviour
 
         col.enabled = true;
         rigid.simulated = true;
-        spriteRenderer.sortingOrder = 3;
+        spriteRenderer.sortingOrder = 4;
         animator.SetBool("Dead", false);
 
         haveToTurn = false;
@@ -44,7 +44,7 @@ public class Enemy : MonoBehaviour
         spriteRenderer = GetComponentInChildren<SpriteRenderer>(true);
         wait = new WaitForSeconds(0.3f);
         
-        animator = GetComponent<Animator>();
+        animator = GetComponentInChildren<Animator>(true); 
     }
 
     void FixedUpdate()

@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: 1c8eb82f10c10a3448d1d47223cf5eb9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8255250310635207938
+    second: 05-mothgate_0
+  - first:
+      213: 5357396799361248852
+    second: 05-mothgate_1
+  - first:
+      213: -4000670698607223082
+    second: 05-mothgate_2
+  - first:
+      213: -6824948367429140193
+    second: 05-mothgate_3
+  - first:
+      213: -1843020038043191622
+    second: 05-mothgate_4
+  - first:
+      213: 885123284034872089
+    second: 05-mothgate_5
+  - first:
+      213: 3349485444998952877
+    second: 05-mothgate_6
+  - first:
+      213: -9165371907043197167
+    second: 05-mothgate_7
+  - first:
+      213: 6053898677855120090
+    second: 05-mothgate_8
+  - first:
+      213: 2511598606749397355
+    second: 05-mothgate_9
+  - first:
+      213: -4060905418038158610
+    second: 05-mothgate_10
+  - first:
+      213: -7332373854095448900
+    second: 05-mothgate_11
+  - first:
+      213: -2166430238127583091
+    second: 05-mothgate_12
+  - first:
+      213: 8162942032289234086
+    second: 05-mothgate_13
+  - first:
+      213: 5914415139531758158
+    second: 05-mothgate_14
+  - first:
+      213: -8088786578605408072
+    second: 05-mothgate_15
+  - first:
+      213: -3309577018968056668
+    second: 05-mothgate_16
+  - first:
+      213: -468437649886795714
+    second: 05-mothgate_17
+  - first:
+      213: 8802142576542075454
+    second: 05-mothgate_18
+  - first:
+      213: -8305554885534507505
+    second: 05-mothgate_19
+  - first:
+      213: -2625169705562904200
+    second: 05-mothgate_20
+  - first:
+      213: 3565949086096609174
+    second: 05-mothgate_21
+  - first:
+      213: -7121585856848870487
+    second: 05-mothgate_22
+  - first:
+      213: -1201196406833884846
+    second: 05-mothgate_23
+  - first:
+      213: 6704317271388952002
+    second: 05-mothgate_24
+  - first:
+      213: 9007359507533267772
+    second: 05-mothgate_25
+  - first:
+      213: 6975790970975690709
+    second: 05-mothgate_26
+  - first:
+      213: 1277599937171765387
+    second: 05-mothgate_27
+  - first:
+      213: 860719563087850817
+    second: 05-mothgate_28
+  - first:
+      213: -405289460765350525
+    second: 05-mothgate_29
+  - first:
+      213: 5568313887193518349
+    second: 05-mothgate_30
+  - first:
+      213: -6415903414392523598
+    second: 05-mothgate_31
+  - first:
+      213: -1325758328163600086
+    second: 05-mothgate_32
+  - first:
+      213: 3764735564798461047
+    second: 05-mothgate_33
+  - first:
+      213: 2576046588650654100
+    second: 05-mothgate_34
+  - first:
+      213: -8714825184727034606
+    second: 05-mothgate_35
+  - first:
+      213: -92033561459498241
+    second: 05-mothgate_36
+  - first:
+      213: 96604892605269542
+    second: 05-mothgate_37
+  - first:
+      213: -8271839263467349581
+    second: 05-mothgate_38
+  - first:
+      213: -5355075612652723109
+    second: 05-mothgate_39
+  - first:
+      213: -8460820217071746412
+    second: 05-mothgate_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 05-mothgate_0
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 386
+        width: 28
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d38595b6a809270800000000000000
+      internalID: 8255250310635207938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_1
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 363
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45eedba110c495a40800000000000000
+      internalID: 5357396799361248852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_2
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 362
+        width: 69
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ded3323233ca78c0800000000000000
+      internalID: -4000670698607223082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_3
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 361
+        width: 75
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f110105be99e841a0800000000000000
+      internalID: -6824948367429140193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_4
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 361
+        width: 81
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab632864a074c66e0800000000000000
+      internalID: -1843020038043191622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_5
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 365
+        width: 45
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913635fefe6984c00800000000000000
+      internalID: 885123284034872089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_6
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 245
+        width: 85
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7f0811443cb7e20800000000000000
+      internalID: 3349485444998952877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_7
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 245
+        width: 87
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f785e8fce0ec080800000000000000
+      internalID: -9165371907043197167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_8
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 245
+        width: 87
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adae2c7c5c4c30450800000000000000
+      internalID: 6053898677855120090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_9
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 244
+        width: 87
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61f9a530adfad220800000000000000
+      internalID: 2511598606749397355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_10
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 243
+        width: 89
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea5063b904c4a7c0800000000000000
+      internalID: -4060905418038158610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_11
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 243
+        width: 91
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4674a04dc2e3a90800000000000000
+      internalID: -7332373854095448900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_12
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 127
+        width: 93
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d809db93d2b4fe1e0800000000000000
+      internalID: -2166430238127583091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_13
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 127
+        width: 95
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac74bc7788984170800000000000000
+      internalID: 8162942032289234086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_14
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 127
+        width: 95
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a9bf5cb39341250800000000000000
+      internalID: 5914415139531758158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_15
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 182
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b00746867bdebf80800000000000000
+      internalID: -8088786578605408072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_16
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 127
+        width: 93
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acdc937c350212d0800000000000000
+      internalID: -3309577018968056668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_17
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 186
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3824177076cf79f0800000000000000
+      internalID: -468437649886795714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_18
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 127
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ac121a90e772a70800000000000000
+      internalID: 8802142576542075454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_19
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 190
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e943916ddbcbc80800000000000000
+      internalID: -8305554885534507505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_20
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 128
+        width: 87
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8796ec0cf06819bd0800000000000000
+      internalID: -2625169705562904200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_21
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 172
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fcae3fccbcc7130800000000000000
+      internalID: 3565949086096609174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_22
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 13
+        width: 87
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3c31d156b0b2d90800000000000000
+      internalID: -7121585856848870487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_23
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 13
+        width: 87
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251d0317b3e745fe0800000000000000
+      internalID: -1201196406833884846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_24
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 100
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c597ae89058a0d50800000000000000
+      internalID: 6704317271388952002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_25
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 96
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3302c2cfb1900d70800000000000000
+      internalID: 9007359507533267772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_26
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 100
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df1264cdecfec060800000000000000
+      internalID: 6975790970975690709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_27
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 95
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b883f24bf52fab110800000000000000
+      internalID: 1277599937171765387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_28
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 94
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14da411e1e3e1fb00800000000000000
+      internalID: 860719563087850817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_29
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 78
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3852fdbf16f106af0800000000000000
+      internalID: -405289460765350525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_30
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 81
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d015b0c6aff964d40800000000000000
+      internalID: 5568313887193518349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_31
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 82
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4fae766d126f6a0800000000000000
+      internalID: -6415903414392523598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_32
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 79
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29facf13d5f99de0800000000000000
+      internalID: -1325758328163600086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_33
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 13
+        width: 87
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774871dbc070f3430800000000000000
+      internalID: 3764735564798461047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_34
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 13
+        width: 87
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499016159b4ffb320800000000000000
+      internalID: 2576046588650654100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_35
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 12
+        width: 87
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21597b8eaa8be0780800000000000000
+      internalID: -8714825184727034606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_36
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 54
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2eac5a6f709bef0800000000000000
+      internalID: -92033561459498241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_37
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 59
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6264d4353a5375100800000000000000
+      internalID: 96604892605269542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_38
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 63
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b956e51406843d80800000000000000
+      internalID: -8271839263467349581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_39
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 54
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b542a7a4a13fea5b0800000000000000
+      internalID: -5355075612652723109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05-mothgate_40
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 51
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492cef407d0259a80800000000000000
+      internalID: -8460820217071746412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      05-mothgate_0: 8255250310635207938
+      05-mothgate_1: 5357396799361248852
+      05-mothgate_10: -4060905418038158610
+      05-mothgate_11: -7332373854095448900
+      05-mothgate_12: -2166430238127583091
+      05-mothgate_13: 8162942032289234086
+      05-mothgate_14: 5914415139531758158
+      05-mothgate_15: -8088786578605408072
+      05-mothgate_16: -3309577018968056668
+      05-mothgate_17: -468437649886795714
+      05-mothgate_18: 8802142576542075454
+      05-mothgate_19: -8305554885534507505
+      05-mothgate_2: -4000670698607223082
+      05-mothgate_20: -2625169705562904200
+      05-mothgate_21: 3565949086096609174
+      05-mothgate_22: -7121585856848870487
+      05-mothgate_23: -1201196406833884846
+      05-mothgate_24: 6704317271388952002
+      05-mothgate_25: 9007359507533267772
+      05-mothgate_26: 6975790970975690709
+      05-mothgate_27: 1277599937171765387
+      05-mothgate_28: 860719563087850817
+      05-mothgate_29: -405289460765350525
+      05-mothgate_3: -6824948367429140193
+      05-mothgate_30: 5568313887193518349
+      05-mothgate_31: -6415903414392523598
+      05-mothgate_32: -1325758328163600086
+      05-mothgate_33: 3764735564798461047
+      05-mothgate_34: 2576046588650654100
+      05-mothgate_35: -8714825184727034606
+      05-mothgate_36: -92033561459498241
+      05-mothgate_37: 96604892605269542
+      05-mothgate_38: -8271839263467349581
+      05-mothgate_39: -5355075612652723109
+      05-mothgate_4: -1843020038043191622
+      05-mothgate_40: -8460820217071746412
+      05-mothgate_5: 885123284034872089
+      05-mothgate_6: 3349485444998952877
+      05-mothgate_7: -9165371907043197167
+      05-mothgate_8: 6053898677855120090
+      05-mothgate_9: 2511598606749397355
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
