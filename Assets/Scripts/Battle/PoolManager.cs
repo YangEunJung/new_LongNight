@@ -41,7 +41,9 @@ public class PoolManager : MonoBehaviour
 
     public void ClearAllObjects()
     {
-         for (int i=0; i<transform.childCount; i++)
+        //Debug.Log($"ClearAllObjects 호출: {name}, 자식 수: {transform.childCount}");
+
+        for (int i=0; i<transform.childCount; i++)
         {
             transform.GetChild(i).gameObject.SetActive(false);
         }

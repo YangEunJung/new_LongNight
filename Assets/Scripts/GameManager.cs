@@ -43,6 +43,8 @@ public class GameManager : MonoBehaviour
 
     public GameObject virtualCamera; // 추가
 
+    
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
@@ -72,6 +74,28 @@ public class GameManager : MonoBehaviour
     {
         StartStory(); // temp
     }
+
+    // ESC로 끄기 추가
+    //private void Update()
+    //{
+    //    if (Input.GetKeyDown(KeyCode.Escape))
+    //    {
+    //        if (guideUI.activeSelf == true)
+    //        {
+    //            guideUI.SetActive(false);
+    //        }
+
+    //        else if (ESCMenu.activeSelf == true)
+    //        {
+    //            ESCMenu.SetActive(false);
+    //        }
+
+    //        else if (WarnPopUp.activeSelf == true)
+    //        {
+    //            WarnPopUp.SetActive(false);
+    //        }
+    //    }
+    //}
 
     // 게임 최초 실행시에만 실행
     public void QuestInit()

@@ -200,11 +200,12 @@ public class BattleSession : MonoBehaviour
         else if (Input.GetKeyDown(KeyCode.Alpha4) && bondCount >= 4) // 추가
             StartCoroutine(Ultimate());
 
-        else if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            Time.timeScale = 0;
-            escUI.gameObject.SetActive(true);
-        }
+        // 조건문 수정
+        //else if (Input.GetKeyDown(KeyCode.Escape) && escUI.gameObject.activeSelf == false)
+        //{
+        //    Time.timeScale = 0;
+        //    escUI.gameObject.SetActive(true);
+        //}
             
     }
 
@@ -619,13 +620,19 @@ public class BattleSession : MonoBehaviour
 
         gameOverUI.SetActive(false);
 
+
+        isLive = false;
+        isEnd = false;
+
+        pool.ClearAllObjects();
+
         // 보스전을 위한 추가
-        if(GameManager.instance.isBossBattle)
+        if (GameManager.instance.isBossBattle)
             BossBattleController.instance.ResetForRetry();
 
         GameManager.instance.isBattle = false;
         GameManager.instance.StartTeamMaking();
-        pool.ClearAllObjects();
+        
     }
 
     // 클리어시 다음으로 버튼, 임시
@@ -634,7 +641,7 @@ public class BattleSession : MonoBehaviour
         // SceneManager.LoadScene(0);
 
         Time.timeScale = 1f; // 추가
-        Debug.Log("스토리 시작 시점의 Time.timeScale: " + Time.timeScale);
+        // Debug.Log("스토리 시작 시점의 Time.timeScale: " + Time.timeScale);
         gameClearUI.SetActive(false);
         // 수정
         GameManager.instance.isBattle = false;

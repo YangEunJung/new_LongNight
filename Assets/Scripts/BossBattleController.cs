@@ -459,6 +459,10 @@ public class BossBattleController : MonoBehaviour
         blackOutBefore.color = color_zero;
         blackOutEffect.color = color_zero;
 
+        // 악몽 패턴을 위한 추가
+        BattleSession.instance.HideGoodNightEffect();
+
+
         StopRielPatterns();
 
         BattleSession.instance.GameClear();
@@ -470,8 +474,11 @@ public class BossBattleController : MonoBehaviour
         rielPhase2 = false;
 
         // 암전 패턴을 위한 추가
-        // blackOutBefore.color = color_zero;
-        // blackOutEffect.color = color_zero;
+        blackOutBefore.color = color_zero;
+        blackOutEffect.color = color_zero;
+
+        // 악몽 패턴을 위한 추가
+        BattleSession.instance.HideGoodNightEffect();
 
         StopRielPatterns();
 

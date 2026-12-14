@@ -1,5 +1,7 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
+//using UnityEngine.Windows;
 
 public class GuideManager : MonoBehaviour
 {
@@ -16,6 +18,19 @@ public class GuideManager : MonoBehaviour
     {
         index = 0;
         UpdateButtonState();
+    }
+
+    // 방향키 지원
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.A) || Input.GetKeyDown(KeyCode.LeftArrow))
+        {
+            LeftButton();
+        }
+        else if (Input.GetKeyDown(KeyCode.D) || Input.GetKeyDown(KeyCode.RightArrow))
+        {
+            RightButton();
+        }
     }
 
     public void LeftButton()
