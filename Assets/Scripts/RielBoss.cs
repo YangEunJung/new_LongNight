@@ -15,12 +15,17 @@ public class RielBoss : Enemy
     public int currentHPPercentIdx;
     public float currentHPPercent;
 
+    public int[] nabHpPercent = { 60, 35 }; // temp
+    public int idx;
+
     // 회전 애니메이션
     public Transform visual;
     bool isTurnAni; // 트윈 도중에 다시 재생하는 걸 막음
     Vector3 turnVec;
     Tween flipTween;
     bool hasPlayedTurn; // 트윈이 끝난 뒤에 다시 재생하지 않도록 막음
+
+    Vector2 rielTransform; //추가
 
     public override void OnEnable()
     {
@@ -29,6 +34,8 @@ public class RielBoss : Enemy
         // 추가
         currentHPPercent = 100;
         hasPlayedTurn = false;
+
+        rielTransform = Vector2.one * 3f;
     }
 
     public void InitializeBoss(float hp, float moveSpeed)
@@ -48,12 +55,15 @@ public class RielBoss : Enemy
         isLive = true;
 
         currentHPPercentIdx = 0;
+        idx = 0;
 
         col.enabled = true;
         rigid.simulated = true;
 
         spriteRenderer.sortingOrder = 11;
         animator.SetBool("Dead", false);
+
+        transform.position = rielTransform;
 
         // 추가
         isTurnAni = false;
@@ -108,6 +118,13 @@ public class RielBoss : Enemy
             //}
 
             BossBattleController.instance.ReachHP(rewardsToQueue);
+        }
+
+        // 납치 관련 추가
+        while (idx < nabHpPercent.Length && currentHPPercent <= nabHpPercent[idx])
+        {
+            idx++;
+            BossBattleController.instance.StartNabchi();
         }
     }
 

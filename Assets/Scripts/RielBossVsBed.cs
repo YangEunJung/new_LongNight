@@ -9,12 +9,33 @@ public class RielBossVsBed : Interactable
 
     bool isGaugeCompleted;
 
+    public Collider2D col; // 추가
+
     public override void OnInteractable()
     {
         base.OnInteractable();
 
         if (!isGaugeCompleted && gaugeSlider != null)
+        {
             gaugeSlider.SetActive(true);
+
+            // 추가
+            Bounds bounds = col.bounds;
+            Vector3 worldPos = new Vector3(bounds.center.x, bounds.min.y, transform.position.z);
+            Vector3 screenPos = Camera.main.WorldToScreenPoint(worldPos);
+            //screenPos.y -= 15f;
+
+            RectTransform rect = gaugeSlider.GetComponent<RectTransform>();
+            RectTransform parent = rect.parent as RectTransform;
+
+            if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
+                parent, screenPos, null, out Vector2 localPos))
+            {
+                rect.localPosition = new Vector3(localPos.x, localPos.y, 0f);
+            }
+            //gaugeSlider.transform.position = Camera.main.WorldToScreenPoint(screenPos); // 추가
+        }
+            
     }
 
     public override void OnFButton()

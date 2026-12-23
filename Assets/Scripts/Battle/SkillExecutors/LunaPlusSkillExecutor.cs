@@ -144,7 +144,7 @@ public class LunaPlusSkillExecutor : SkillExecutor
         while (isCharge && Timer <= maxTime)
         {
             Timer += Time.unscaledDeltaTime;
-            damagePercent = Mathf.Min(timer / maxChargeTime, 1f);
+            damagePercent = Mathf.Min(Timer / maxChargeTime, 1f);
 
             // 1. È° È¸Àü
             transform.Rotate(Vector3.back * 150f * Time.unscaledDeltaTime);
@@ -212,6 +212,9 @@ public class LunaPlusSkillExecutor : SkillExecutor
             return;
 
         this.maxCoolTime -= base.skillState.originSkillData.levels[base.skillState.level].value;
+
+        maxCoolTime = Mathf.Max(0f, maxCoolTime);
+        timer = Mathf.Min(timer, maxCoolTime);
     }
 
     public override void ApplyStats()

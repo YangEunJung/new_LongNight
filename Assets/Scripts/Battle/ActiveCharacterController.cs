@@ -36,6 +36,17 @@ public class ActiveCharacterController : MonoBehaviour
         if (currentState != null && currentState.isDead) return;
         if (isDashing || isBeingPulled) return; //  대쉬 중일 땐 일반 이동 제한
 
+        if (currentState.currentHp <= 0 && !currentState.isDead)
+        {
+            Die();
+            return;
+        }
+
+        bool canMove =
+            BattleSession.instance.isLive ||
+            BossBattleController.instance.isNabchiMinigame;
+
+
         inputVec.x = Input.GetAxisRaw("Horizontal");
         inputVec.y = Input.GetAxisRaw("Vertical");
 

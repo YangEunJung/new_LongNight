@@ -120,6 +120,10 @@ public class DropPlusSkillExecutor : SkillExecutor
             return;
 
         this.maxCoolTime -= base.skillState.originSkillData.levels[base.skillState.level].value;
+
+        // Ãß°¡
+        maxCoolTime = Mathf.Max(0f, maxCoolTime);
+        timer = Mathf.Min(timer, maxCoolTime);
     }
 
     public override void ApplyStats()

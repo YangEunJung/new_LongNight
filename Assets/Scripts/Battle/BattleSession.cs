@@ -149,6 +149,9 @@ public class BattleSession : MonoBehaviour
 
         // 플레이어 캐릭터 위치 초기화 코드 추가
         activeCharacterController.rigid.position = Vector3.zero;
+        // 변수값 초기화 코드 추가
+        activeCharacterController.isDashing = false;
+        activeCharacterController.isBeingPulled = false;
 
 
         InitAllSkillExecutors();
@@ -349,6 +352,8 @@ public class BattleSession : MonoBehaviour
         CharacterRuntimeState currentState = teamRuntimeState[currentSlotNum];
         activeCharacterController.ApplyCharacter(currentState);
 
+        if (BossBattleController.instance.isNabchiMinigame) return;
+
         // 이미 실행중인 스킬이 있다면
         if (currentExecutor != null)
         {
@@ -426,14 +431,42 @@ public class BattleSession : MonoBehaviour
     }
 
     // 추가: 백타입 캐릭터의 스킬은 레벨업과 상관없이 계속 실행된다.
+    // 수정: 이미 실행중인데 또 실행하진 않도록.
     public void BackSkillActive()
     {
-        if (backData != null)
+        if (backData == null || backExecutor == null)
+            return;
+
+        if (backExecutor.gameObject.activeSelf)
+            return;
+
+        backExecutor.Activate();
+    }
+
+    // 추가: 모든 스킬시행자를 비활성화하는 함수, 프론트 + 백 모두 비활성화 해야됨
+    public void DisableBattleSkills()
+    {
+        foreach (SkillExecutor s in currentExecutor)
         {
-            backExecutor.Activate();
+            if (s != null) //  추가: s가 비어있지 않을 때만 끔.
+            {
+                s.Deactivate();
+            }
+        }
+
+        if (backExecutor != null)
+        {
+            if (!(backExecutor is AmelBackSkillExecutor))
+                backExecutor.Deactivate();
+        }
+
+        if (skillCoolTimeUI != null)
+        {
+            skillCoolTimeUI.gameObject.SetActive(false);
         }
     }
-    
+
+
     public void OnEnemyKilled(Enemy enemy)
     {
         killCount++;
@@ -502,8 +535,15 @@ public class BattleSession : MonoBehaviour
     {
         foreach (CharacterRuntimeState c in teamRuntimeState)
         {
-            if (c.currentHp != c.originCharacterData.maxHealth)
-                c.currentHp += c.originCharacterData.maxHealth * 0.1f;
+            if (c == null || c.isDead || c.currentHp <= 0)
+                continue;
+
+            float maxHp = c.originCharacterData.maxHealth;
+
+            c.currentHp = Mathf.Min(
+                c.currentHp + maxHp * 0.1f,
+                maxHp
+            );
         }
     }
 

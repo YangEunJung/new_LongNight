@@ -11,6 +11,8 @@ public class Interactable : MonoBehaviour
     // 0이면 한 번 누르기, 양수면 해당 시간만큼 누르기
     public virtual float HoldSeconds => 0f;
 
+    public virtual bool CanInteract => true;
+
 
     private void Awake()
     {
@@ -21,7 +23,8 @@ public class Interactable : MonoBehaviour
     public virtual void OnInteractable()
     {
         FImage.SetActive(true);
-        FImage.transform.position = transform.position;
+        //FImage.transform.position = transform.position;
+        FImage.transform.position = Camera.main.WorldToScreenPoint(transform.position);
     }
 
     public virtual void OnFButton()

@@ -157,10 +157,10 @@ TextureImporter:
       name: bunsu
       rect:
         serializedVersion: 2
-        x: 478
-        y: 530
-        width: 290
-        height: 220
+        x: 477
+        y: 586
+        width: 291
+        height: 164
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -201,10 +201,10 @@ TextureImporter:
       name: bunsu_down
       rect:
         serializedVersion: 2
-        x: 478
+        x: 477
         y: 490
-        width: 290
-        height: 40
+        width: 291
+        height: 96
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}

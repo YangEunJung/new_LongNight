@@ -46,6 +46,9 @@ public class RielLaser : MonoBehaviour
     
     public bool isLaserPattern;
 
+    public bool isLaserLooping; // 추가
+    //public float turnSpeed; // 추가
+
     private void Awake()
     {
         col = GetComponentInChildren<Collider2D>();
@@ -59,6 +62,8 @@ public class RielLaser : MonoBehaviour
         waitStart = new WaitForSeconds(0.9f);
         waitLoop = new WaitForSeconds(5f);
         waitEnd = new WaitForSeconds(0.9f);
+
+        
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -84,12 +89,14 @@ public class RielLaser : MonoBehaviour
         // Debug.Log($"레이저 코루틴 시작: {name}, timeScale={Time.timeScale}");
 
         // 루프 시작
+        isLaserLooping = true; // 추가
         LoopMode();
         col.enabled = true;
         // Debug.Log($"콜라이더 켜짐: {col.name}, enabled={col.enabled}, active={col.gameObject.activeInHierarchy}");
         yield return waitLoop;
 
         // 애니메이션 끄기
+        isLaserLooping = false; // 추가
         col.enabled = false;
         anim.SetTrigger("end");
         StartEndMode();

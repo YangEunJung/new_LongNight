@@ -1168,7 +1168,7 @@ TextureImporter:
         width: 139
         height: 89
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1177,6 +1177,58 @@ TextureImporter:
       bones: []
       spriteID: 58db9b07501027747af6846dee038067
       internalID: -1260097575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_01_0
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 593
+        width: 401
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 236aeb3776de78945a6920dc004397aa
+      internalID: -2112334020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: door_new
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 593
+        width: 262
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 131, y: 87.5}
+        - {x: -200, y: 87.5}
+        - {x: -200, y: -87.5}
+        - {x: -60.5, y: -87.5}
+        - {x: -65.5, y: 39.5}
+        - {x: 101.5, y: 36.5}
+        - {x: 107.5, y: -87.5}
+        - {x: 131, y: -87.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f41c58a76a3c33145a736acf08cee652
+      internalID: 1267805556
       vertices: []
       indices: 
       edges: []
@@ -1197,6 +1249,7 @@ TextureImporter:
     nameFileIdTable:
       BigFlower: 6688786458443039016
       BigFlower2: -5608464389752024610
+      KakaoTalk_20261201_162511029_01_0: -2112334020
       KakaoTalk_20261201_162511029_01_10: -2023516847527850825
       KakaoTalk_20261201_162511029_01_100: 9145263173566394016
       KakaoTalk_20261201_162511029_01_11: -4415169252217440410
@@ -1285,6 +1338,7 @@ TextureImporter:
       bowl6: -6213092059950574616
       door: -5355246224642495404
       door2: -2035224944
+      door_new: 1267805556
       glass: 2237483688873839684
       glass1: 3986808380452369166
       glass2: 6819600020366799850

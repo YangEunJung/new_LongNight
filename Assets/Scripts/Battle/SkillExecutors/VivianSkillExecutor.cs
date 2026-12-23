@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class VivianSkillExecutor : SkillExecutor
@@ -12,6 +13,8 @@ public class VivianSkillExecutor : SkillExecutor
 
     public GameObject spawnPositions; // 인스펙터로 연결, 빈 오브젝트에 생성 될 만한 위치만 자식으로 여럿 가지고 있음.
     Transform[] pos;
+
+    List<Transform> activeTowers = new List<Transform>(); // 비활성화 관련 추가
 
     public override void Init(CharacterRuntimeState owner, SkillRuntimeState skillState)
     {
@@ -41,6 +44,16 @@ public class VivianSkillExecutor : SkillExecutor
     public override void Deactivate()
     {
         Debug.Log("비비안 스킬 off");
+
+        StopAllCoroutines();
+
+        foreach (Transform tower in activeTowers)
+        {
+            if (tower != null)
+                tower.gameObject.SetActive(false);
+        }
+        activeTowers.Clear();
+
         base.Deactivate();
     }
 
@@ -69,6 +82,8 @@ public class VivianSkillExecutor : SkillExecutor
         tower.GetComponent<VivianTower>().Init(this, prefabID + 1);
         tower.gameObject.SetActive(true);
 
+        activeTowers.Add(tower); // 추가
+
         float runtimeTimer = 0f;
         while (runtimeTimer <= dealTime)
         {
@@ -79,6 +94,7 @@ public class VivianSkillExecutor : SkillExecutor
 
         
         tower.gameObject.SetActive(false);
+        activeTowers.Remove(tower); // 추가
     }
 
     public override void ApplyStats()

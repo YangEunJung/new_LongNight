@@ -26,12 +26,32 @@ public class InteractionController : MonoBehaviour
 
     private void Update()
     {
-        Collider2D foundCol =
-            Physics2D.OverlapCircle(transform.position, 2f, targetLayer);
+        Collider2D[] foundCol =
+            Physics2D.OverlapCircleAll(transform.position, 2f, targetLayer);
 
-        Interactable foundTarget = foundCol != null
-            ? foundCol.GetComponentInParent<Interactable>()
-            : null;
+        Interactable foundTarget = null;
+        Collider2D foundTargetCol = null;
+        float nearestDistance = float.MaxValue;
+
+        foreach (Collider2D col in foundCol)
+        {
+            Interactable candidate = col.GetComponentInParent<Interactable>();
+
+            if (candidate == null || !candidate.CanInteract)
+                continue;
+
+            float distance = Vector2.Distance(transform.position, candidate.transform.position);
+
+            if (distance < nearestDistance)
+            {
+                nearestDistance = distance;
+                foundTarget = candidate;
+                foundTargetCol = col;
+            }
+        }
+
+        targetCol = foundTargetCol;
+
 
         // 대상이 바뀌었을 때 이전 대상의 안내를 정리
         if (foundTarget != target)
@@ -46,8 +66,6 @@ public class InteractionController : MonoBehaviour
             holdTime = 0f;
             holdCompleted = false;
         }
-
-        targetCol = foundCol;
 
         // 주변에 대상이 없으면 여기서 끝
         if (target == null)
