@@ -21,17 +21,19 @@ public class AmelBasicSkillExecutor : SkillExecutor
         prefabID = 4;
         damage = base.owner.currentPower;
         speed = 0.3f;
+
+        per = 1; //추가
     }
     public override void Activate()
     {
         base.Activate();
         //Init();
-        Debug.Log("아멜 기본 스킬 on");
+        //Debug.Log("아멜 기본 스킬 on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("아멜 기본 스킬 off");
+        //Debug.Log("아멜 기본 스킬 off");
         base.Deactivate();
     }
 

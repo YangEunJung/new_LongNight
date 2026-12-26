@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: WhiteHall
+  m_Controller: {fileID: 9100000, guid: e4cf8db1d99db5440b0bfeef026e98bb, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 8dd9fb2e374000b42ae010257bee9e71, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9b41f456e2bc7ee4ca32965b4f33cfe6, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 077ff47fae3ce354eb3c7f7891265dab, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 458a1855fd4eaa347bb638609e2e6bdc, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 577e266f9191e8948a3cabd0be78bdec, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 72b22ee03890ad84a99a85cea325be50, type: 2}

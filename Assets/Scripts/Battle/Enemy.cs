@@ -32,7 +32,7 @@ public class Enemy : MonoBehaviour
 
         col.enabled = true;
         rigid.simulated = true;
-        spriteRenderer.sortingOrder = 3;
+        spriteRenderer.sortingOrder = 4;
         animator.SetBool("Dead", false);
 
         haveToTurn = false;
@@ -44,7 +44,7 @@ public class Enemy : MonoBehaviour
         spriteRenderer = GetComponentInChildren<SpriteRenderer>(true);
         wait = new WaitForSeconds(0.3f);
         
-        animator = GetComponent<Animator>();
+        animator = GetComponentInChildren<Animator>(true); 
     }
 
     void FixedUpdate()
@@ -146,14 +146,18 @@ public class Enemy : MonoBehaviour
         if (!collision.gameObject.CompareTag("Player")) return;
         if (!BattleSession.instance.isLive) return;
         
+        // ¸®¿¤ÀÌ¿Í Â¬ŽÎ Ãß°¡
         switch (monsterID)
         {
             case 0:
                 BattleSession.instance.activeCharacterController.currentState.currentHp -= 1 * Time.deltaTime;
                 break;
             case 1:
+            case 2:
+            case 3:
                 BattleSession.instance.activeCharacterController.currentState.currentHp -= 2 * Time.deltaTime;
                 break;
+
         }
 
         float hp = target.GetComponent<ActiveCharacterController>().currentState.currentHp;

@@ -5,6 +5,7 @@ public class Icon : MonoBehaviour
 {
     public int iconIndex;
     public Image iconImage;
+    public ActiveSkillCoolTimeIcon activeIcon; // 인스펙터 연결로 추가
 
     private void Awake()
     {
@@ -15,5 +16,10 @@ public class Icon : MonoBehaviour
     public void InitIcon(CharacterData data)
     {
         iconImage.sprite = data.icon;
+
+        // new
+        if (activeIcon != null)
+            activeIcon.Clear();
     }
+
 }

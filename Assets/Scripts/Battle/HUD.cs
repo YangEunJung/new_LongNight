@@ -3,8 +3,8 @@ using UnityEngine.UI;
 
 public class HUD : MonoBehaviour
 {
-    // 보스 체력 추가, 악몽스택 추가
-    public enum DataType { Level, Exp, KillCount, Time, MainHp, SubHp0, SubHp1, SubHp2, Icon, BossHp, SleepStackText }
+    // 보스 체력 추가, 악몽스택 추가, 침대 슬라이더 추가
+    public enum DataType { Level, Exp, KillCount, Time, MainHp, SubHp0, SubHp1, SubHp2, Icon, BossHp, SleepStackText, BedSlider }
     public DataType type;
     Text myText;
     Slider mySlider;
@@ -68,6 +68,17 @@ public class HUD : MonoBehaviour
                 break;
             case DataType.SleepStackText:
                 myText.text = string.Format("x {0:D2}", BossBattleController.instance.sleepStack);
+                break;
+            case DataType.BedSlider:
+                var player = BattleSession.instance.activeCharacterController;
+                var interaction = player != null
+                    ? player.GetComponent<InteractionController>()
+                    : null;
+
+                mySlider.value = interaction != null
+                    ? interaction.HoldProgress
+                    : 0f;
+
                 break;
         }
     }

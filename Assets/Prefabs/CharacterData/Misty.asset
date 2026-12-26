@@ -16,7 +16,7 @@ MonoBehaviour:
   characterName: "\uBBF8\uC2A4\uD2F0"
   characterID: 5
   icon: {fileID: 480396437, guid: e212211eaf3a9a449af19339d0e34ff0, type: 3}
-  description: "\uAC78\uC74C\uC744 \uB530\uB77C \n\uC545\uBCF4\uB97C \uC9D3\uC2B5\uB2C8\uB2E4.\n\uC545\uBCF4
+  description: "\uAC78\uC74C\uC744 \uB530\uB77C \n\uC545\uBCF4\uB97C \uC0DD\uC131\uD569\uB2C8\uB2E4.\n\uC545\uBCF4
     \uB0B4\uC758 \uC801\uB4E4\uC740\n\uC989\uC0AC\uD569\uB2C8\uB2E4.\n"
   Illustrate: {fileID: 8309488502005755393, guid: e212211eaf3a9a449af19339d0e34ff0, type: 3}
   moveAnim: {fileID: 22100000, guid: bceb7d52388417f4db38924a11a0ab6a, type: 2}

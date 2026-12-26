@@ -8,6 +8,7 @@ TagManager:
   - bullet
   - area
   - music
+  - shield
   layers:
   - Default
   - TransparentFX
@@ -15,7 +16,7 @@ TagManager:
   - enemy
   - Water
   - UI
-  - 
+  - interactable
   - 
   - 
   - 
