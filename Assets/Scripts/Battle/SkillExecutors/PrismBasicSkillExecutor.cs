@@ -6,7 +6,7 @@ public class PrismBasicSkillExecutor : SkillExecutor
     public ActiveCharacterController character;
     
     //bool isDashing; // 돌진 중인가, character에서 다루게 함
-    public bool isCooldown; // 쿨타임 중인가
+    //public bool isCoolDown; // 쿨타임 중인가
     //public float cooldownTimer; // 남은 쿨타임 타이머
     //public float maxCoolTime; // 남은 쿨타임 최대치, (이후 아멜 백에 의해 변동될 수 있음)
     public bool hasHitEnemy; // 이번 돌진에서 적을 처치했는가?
@@ -18,6 +18,9 @@ public class PrismBasicSkillExecutor : SkillExecutor
     WaitForFixedUpdate wait;
     WaitForSeconds waitSeconds;
 
+    protected override bool CanTickCooldown =>
+        character == null || !character.isDashing;
+
     public override void Init(CharacterRuntimeState owner, SkillRuntimeState skillState)
     {
         base.Init(owner, skillState);
@@ -27,7 +30,7 @@ public class PrismBasicSkillExecutor : SkillExecutor
         //maxCoolTime = skillState.coolTime; // 임시, 이후 구조 수정에 따라 변경될 수 있음.
         timer = 0;
 
-        isCooldown = false;
+        isCoolDown = false;
         hasHitEnemy = false;
 
         wait = new WaitForFixedUpdate();
@@ -37,12 +40,12 @@ public class PrismBasicSkillExecutor : SkillExecutor
     public override void Activate()
     {
         base.Activate();
-        Debug.Log("프리즘 기본 스킬 on");
+        //Debug.Log("프리즘 기본 스킬 on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("프리즘 기본 스킬 off");
+        //Debug.Log("프리즘 기본 스킬 off");
         base.Deactivate();
 
         hasHitEnemy = false;
@@ -62,21 +65,21 @@ public class PrismBasicSkillExecutor : SkillExecutor
     {
         if (character.isDashing) return;
 
-        if (timer > 0)
-        {
-            timer -= Time.deltaTime;
-            if (timer <= 0)
-            {
-                isCooldown = false;
-                timer = 0;
-            }
-        }
+        //if (timer > 0)
+        //{
+        //    timer -= Time.deltaTime;
+        //    if (timer <= 0)
+        //    {
+        //        isCoolDown = false;
+        //        timer = 0;
+        //    }
+        //}
         
 
         dashVec.x = Input.GetAxisRaw("Horizontal");
         dashVec.y = Input.GetAxisRaw("Vertical");
 
-        if (!isCooldown && Input.GetKeyDown(KeyCode.Space))
+        if (!isCoolDown && Input.GetKeyDown(KeyCode.Space))
         {
             if (dashVec != Vector2.zero) // 방향키를 누른 상태일 때만 돌진
             {
@@ -144,12 +147,12 @@ public class PrismBasicSkillExecutor : SkillExecutor
 
         if (hasHitEnemy)
         {
-            isCooldown = false; // 쿨타임
+            isCoolDown = false; // 쿨타임
             timer = 0; // 남은 쿨타임
         }
         else
         {
-            isCooldown = true; // 쿨타임
+            isCoolDown = true; // 쿨타임
             timer = maxCoolTime; // 남은 쿨타임
         }
     }

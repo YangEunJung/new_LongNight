@@ -1,6 +1,7 @@
 using NUnit.Framework;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
 //using UnityEngine.UI;
 
 public class LevelUp : MonoBehaviour
@@ -35,7 +36,10 @@ public class LevelUp : MonoBehaviour
         // 사운드
         AudioManager.instance.PlaySfx(AudioManager.SFX.LevelUp); // temp
 
-        rect.localScale = Vector3.one;
+        //rect.localScale = Vector3.one;
+        gameObject.SetActive(true); // 편의성 관련 추가
+        if (warnPopup != null)
+            warnPopup.SetActive(false);
         BattleSession.instance.Stop();
 
 
@@ -59,6 +63,14 @@ public class LevelUp : MonoBehaviour
             items[i].gameObject.SetActive(true);
             items[i].Init(selected[i]);
         }
+
+        // 유저 편의성을 위한 버튼 네비게이션을 위한 (?) 수정
+        // 선택된 스킬 버튼들을 활성화하고 Init한 직후
+        if (EventSystem.current != null && selected.Length > 0)
+        {
+            EventSystem.current.SetSelectedGameObject(null);
+            EventSystem.current.SetSelectedGameObject(items[0].gameObject);
+        }
     }
 
     public void Hide()
@@ -72,7 +84,10 @@ public class LevelUp : MonoBehaviour
         // 사운드
         AudioManager.instance.PlaySfx(AudioManager.SFX.Select); // temp
 
-        rect.localScale = Vector3.zero;
+        //rect.localScale = Vector3.zero;
+        if (warnPopup != null)
+            warnPopup.SetActive(false);
+        gameObject.SetActive(false); // 편의성 관련 추가
         BattleSession.instance.Resume();
     }
 

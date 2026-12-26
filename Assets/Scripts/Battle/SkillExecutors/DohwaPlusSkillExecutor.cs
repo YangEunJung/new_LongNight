@@ -5,7 +5,7 @@ public class DohwaPlusSkillExecutor : SkillExecutor
 {
     public bool isParrying;// 패링 모드에 진입했는지
     public float onParryTime; // 패링모드 지속시간, 0.5초
-    public bool isCoolDown; // 쿨타임 중인가
+    //public bool isCoolDown; // 쿨타임 중인가
     //public float maxCoolTime; // 발동에 필요한 쿨타임
     //public float cooldownTimer; // 남은 쿨타임 타이머
 
@@ -16,6 +16,8 @@ public class DohwaPlusSkillExecutor : SkillExecutor
 
     public ActiveCharacterController character;
     public DowhaBasicSkillExecutor basicExecutor;
+
+    protected override bool CanTickCooldown => !isParrying;
 
     public override void Init(CharacterRuntimeState owner, SkillRuntimeState skillState)
     {
@@ -43,12 +45,12 @@ public class DohwaPlusSkillExecutor : SkillExecutor
     public override void Activate()
     {
         base.Activate();
-        Debug.Log("도화 증강 스킬 on");
+        //Debug.Log("도화 증강 스킬 on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("도화 증강 스킬 off");
+        //Debug.Log("도화 증강 스킬 off");
         base.Deactivate();
 
         isParrying = false;
@@ -58,7 +60,8 @@ public class DohwaPlusSkillExecutor : SkillExecutor
         }
 
         // 칼 색상 변경
-        ChangeColorBlade(Color.white);
+        if (basicExecutor != null)
+            ChangeColorBlade(Color.white);
     }
 
     private void Update()
@@ -66,15 +69,15 @@ public class DohwaPlusSkillExecutor : SkillExecutor
         if (!BattleSession.instance.isLive) return;
 
         // 쿨타임 타이머
-        if (isCoolDown && !isParrying)
-        {
-            timer -= Time.deltaTime;
-            if (timer <= 0)
-            {
-                timer = 0;
-                isCoolDown = false;
-            }
-        }
+        //if (isCoolDown && !isParrying)
+        //{
+        //    timer -= Time.deltaTime;
+        //    if (timer <= 0)
+        //    {
+        //        timer = 0;
+        //        isCoolDown = false;
+        //    }
+        //}
 
         if (!isCoolDown && !isParrying && Input.GetKeyDown(KeyCode.Space))
         {
@@ -138,8 +141,8 @@ public class DohwaPlusSkillExecutor : SkillExecutor
 
     public void ChangeColorBlade(Color color)
     {
-        if (basicExecutor == null)
-            basicExecutor = character.GetComponentInChildren<DowhaBasicSkillExecutor>();
+        if (basicExecutor == null && character != null)
+            basicExecutor = character.GetComponentInChildren<DowhaBasicSkillExecutor>(true);
 
         if (basicExecutor == null)
         {

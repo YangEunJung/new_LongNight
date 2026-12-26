@@ -34,12 +34,12 @@ public class RielSkillExecutor : SkillExecutor
     public override void Activate()
     {
         base.Activate();
-        Debug.Log("¸®¿¤ ½ºÅ³ on");
+        //Debug.Log("¸®¿¤ ½ºÅ³ on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("¸®¿¤ ½ºÅ³ off");
+        //Debug.Log("¸®¿¤ ½ºÅ³ off");
         base.Deactivate();
     }
 

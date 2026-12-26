@@ -5,7 +5,7 @@ public class MistyPlusSkillExecutor : SkillExecutor
 {
     public ActiveCharacterController character;
 
-    public bool isCooldown; // 쿨타임 중인가
+    //public bool isCoolDown; // 쿨타임 중인가
     //public float maxCoolTime; // 남은 쿨타임 최대치, (이후 아멜 백에 의해 변동될 수 있음)
     //public float cooldownTimer; // 남은 쿨타임 타이머
 
@@ -17,6 +17,8 @@ public class MistyPlusSkillExecutor : SkillExecutor
     public float dashSpeed; //빨라지는 이동 속도 값, 인스펙터로 넣음, 약 2f?
     //public Vector2 dashVec; // 이동 방향
 
+    protected override bool CanTickCooldown => !onDdang;
+
     public override void Init(CharacterRuntimeState owner, SkillRuntimeState skillState)
     {
         base.Init(owner, skillState);
@@ -25,7 +27,7 @@ public class MistyPlusSkillExecutor : SkillExecutor
         damage = owner.currentPower;
         //maxCoolTime = skillState.coolTime;
 
-        isCooldown = false;
+        isCoolDown = false;
         onDdang = false;
 
         character = GetComponentInParent<ActiveCharacterController>();
@@ -36,12 +38,12 @@ public class MistyPlusSkillExecutor : SkillExecutor
     public override void Activate()
     {
         base.Activate();
-        Debug.Log("미스티 증강 스킬 on");
+        //Debug.Log("미스티 증강 스킬 on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("미스티 증강 스킬 off");
+        //Debug.Log("미스티 증강 스킬 off");
         base.Deactivate();
 
         // 마찬가지로 레벨업 등으로 강제로 꺼질 때 청소하는 역할
@@ -65,17 +67,17 @@ public class MistyPlusSkillExecutor : SkillExecutor
 
         //if (onDdang) return;
 
-        if (!onDdang && isCooldown)
-        {
-            timer -= Time.deltaTime;
-            if (timer <= 0)
-            {
-                isCooldown = false;
-                timer = 0;
-            }
-        }
+        //if (!onDdang && isCoolDown)
+        //{
+        //    timer -= Time.deltaTime;
+        //    if (timer <= 0)
+        //    {
+        //        isCoolDown = false;
+        //        timer = 0;
+        //    }
+        //}
 
-        if (!onDdang && !isCooldown && Input.GetKeyDown(KeyCode.Space))
+        if (!onDdang && !isCoolDown && Input.GetKeyDown(KeyCode.Space))
         {
             StartCoroutine(DdangDdangE());
         }
@@ -123,7 +125,7 @@ public class MistyPlusSkillExecutor : SkillExecutor
 
         // 끝난 뒤
         onDdang = false;
-        isCooldown = true;
+        isCoolDown = true;
         timer = maxCoolTime;
         character.isDashing = false;
 

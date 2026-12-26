@@ -31,14 +31,19 @@ public class GameManager : MonoBehaviour
     public bool isBattle;
     public bool isStory; // 추가
 
+    public bool isBossBattle; // 추가
+
     [Header("# Object")]
     public GameObject TeamMakerUI;
     public GameObject BattleSessionHUD;
     public GuideManager Guide; // 추가
     public GameObject[] maps;
     public TeamMaker TeamMaker; // 추가 및 오브젝트에서 연결 필요
+    public GameObject prismText; // 보스전 프리즘 필수 참전 관련 추가
 
     public GameObject virtualCamera; // 추가
+
+    
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
@@ -69,6 +74,28 @@ public class GameManager : MonoBehaviour
     {
         StartStory(); // temp
     }
+
+    // ESC로 끄기 추가
+    //private void Update()
+    //{
+    //    if (Input.GetKeyDown(KeyCode.Escape))
+    //    {
+    //        if (guideUI.activeSelf == true)
+    //        {
+    //            guideUI.SetActive(false);
+    //        }
+
+    //        else if (ESCMenu.activeSelf == true)
+    //        {
+    //            ESCMenu.SetActive(false);
+    //        }
+
+    //        else if (WarnPopUp.activeSelf == true)
+    //        {
+    //            WarnPopUp.SetActive(false);
+    //        }
+    //    }
+    //}
 
     // 게임 최초 실행시에만 실행
     public void QuestInit()
@@ -195,6 +222,10 @@ public class GameManager : MonoBehaviour
             case Quest.Chapter5_0:
                 currentMap = maps[3];
                 break;
+            case Quest.Chapter6_0:
+            case Quest.Chapter6_1:
+                currentMap = maps[4];
+                break;
             default:
                 break;
         }
@@ -212,8 +243,6 @@ public class GameManager : MonoBehaviour
         isBattle = false;
         isStory = false;
 
-        // 플레이어블 캐릭터를 넘기는 로직을 생각해봐야겠다. 
-
         //StorySessionHUD.SetActive(false);
         TeamMakerUI.SetActive(true);
         BattleSessionHUD.SetActive(false);
@@ -222,10 +251,28 @@ public class GameManager : MonoBehaviour
         {
             Guide.ShowPopup();
         }
+        else if (currentQuest == Quest.Chapter6_0)
+        {
+            Guide.ShowInteractionGuide();
+        }
+
+        if (currentQuest == Quest.Chapter6_0 || currentQuest == Quest.Chapter6_1)
+        {
+            prismText.SetActive(true);
+        }
+        else
+        {
+            prismText.SetActive(false);
+        }
     }
 
     public void StartBattle()
     {
+        // 보스전으로 인한 추가
+        isBossBattle =
+            currentQuest == Quest.Chapter6_0 ||
+            currentQuest == Quest.Chapter6_1;
+
         isTeamMaking = false;
         isBattle = true;
         isStory = false;

@@ -37,6 +37,12 @@ public class TeamMaker : MonoBehaviour
     public GameObject backCharacterInfoUI;
     public GameObject warnPopUpUI;
 
+    // 프리즘 필수 참전 관련 후가
+    public GameObject prismPopUp;
+
+    // 유저 편의성 관련 추가
+    public GameObject teamMakerUI;
+
     Color zero = new Color(1f, 1f, 1f, 0f); // 투명색
     Color one = new Color(1f, 1f, 1f, 1f); // 이미지 보이게
 
@@ -152,11 +158,27 @@ public class TeamMaker : MonoBehaviour
     {
         // 1. result에 UI 전용 배열을 저장함
         BuildResultTeam();
+        //Debug.Log($"퀘스트: {GameManager.instance.currentQuest}");
+        //Debug.Log($"전방 인원: {result.front.Length}");
+        //Debug.Log($"프리즘 포함: {IsContainPrism()}");
+
+        //foreach (CharacterData c in result.front)
+        //    Debug.Log($"편성: {c.character}");
 
         if (result.front.Length == 0)
         {
             Debug.LogWarning("프론트 캐릭터는 최소 1명 필요합니다.");
             warnPopUpUI.SetActive(true);
+            return;
+        }
+
+        // 보스전 프리즘 필수 참전을 위해 추가
+        if ((GameManager.instance.currentQuest == GameManager.Quest.Chapter6_0 
+            || GameManager.instance.currentQuest == GameManager.Quest.Chapter6_1)
+            && !IsContainPrism())
+        {
+            Debug.LogWarning("프리즘을 반드시 출전시켜야 합니다.");
+            prismPopUp.SetActive(true);
             return;
         }
 
@@ -194,6 +216,7 @@ public class TeamMaker : MonoBehaviour
         holdIndex = index;
 
         // 2. 캐릭터 정보 UI를 켠다. 
+        // 유저 편의성 관련 수정: 기존 페이지는 끄고 새 페이지만을 킴.
         if (index != 10)
         {
             CharacterInfoUI_Init(true);
@@ -205,7 +228,7 @@ public class TeamMaker : MonoBehaviour
             CharacterInfoUI_Init(false);
             backCharacterInfoUI.SetActive(true);
         }
-            
+        teamMakerUI.SetActive(false); // 유저 편의성 관련 추가
     }
 
     // x버튼 클릭시 작동하는 함수 -> 캐릭터 정보창을 끈다.
@@ -215,6 +238,8 @@ public class TeamMaker : MonoBehaviour
             frontCharacterInfoUI.SetActive(false);
         else
             backCharacterInfoUI.SetActive(false);
+
+        teamMakerUI.SetActive(true); // 유저 편의성 관련 추가
     }
 
     // 프론트 캐릭터 정보에서 결정 버튼 클릭시 작동하는 함수
@@ -228,8 +253,9 @@ public class TeamMaker : MonoBehaviour
         frontSlots[holdIndex] = hold;
 
         // 2. 캐릭터 정보창 ui를 꺼야함. XButton 호출해도 되려나.
-        TeamMaker_Init();
         XButton(true);
+        TeamMaker_Init();
+        
 
         // 3. 사운드
         AudioManager.instance.PlaySfx(AudioManager.SFX.Select); // temp
@@ -246,8 +272,9 @@ public class TeamMaker : MonoBehaviour
         backSlot = hold;
 
         // 2. 캐릭터 정보창 ui를 꺼야함. XButton 호출해도 되려나.
-        TeamMaker_Init();
         XButton(false);
+        TeamMaker_Init();
+        
 
         // 3. 사운드
         AudioManager.instance.PlaySfx(AudioManager.SFX.Select); // temp
@@ -310,9 +337,29 @@ public class TeamMaker : MonoBehaviour
         }
     }
 
+    // 보스전에서 프리즘 필수 참전을 위해 추가, 현재 편성된 조합에 프리즘이 있는지 검사한다. 
+    // 반환값은 bool
+    bool IsContainPrism()
+    {
+        bool isContainPrism = false;
+
+        foreach (CharacterData c in result.front)
+        {
+            if (c.character == CharacterData.Character.Prism)
+            {
+                isContainPrism = true;
+                break;
+            }
+        }
+
+        return isContainPrism;
+    }
+
     public void OKButton()
     {
         warnPopUpUI.SetActive(false);
+        prismPopUp.SetActive(false);
+
     }
 
     public class Team

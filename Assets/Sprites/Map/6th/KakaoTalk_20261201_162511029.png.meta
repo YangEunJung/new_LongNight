@@ -1,0 +1,1544 @@
+fileFormatVersion: 2
+guid: 7d6f1507460ce674c9ff791bda0d8e78
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1204785589411304167
+    second: KakaoTalk_20261201_162511029_0
+  - first:
+      213: -7802891731042286633
+    second: KakaoTalk_20261201_162511029_1
+  - first:
+      213: 6578647952795488488
+    second: KakaoTalk_20261201_162511029_2
+  - first:
+      213: -5186482816015925481
+    second: KakaoTalk_20261201_162511029_3
+  - first:
+      213: -3658925184108655857
+    second: KakaoTalk_20261201_162511029_4
+  - first:
+      213: 6251276299198160310
+    second: KakaoTalk_20261201_162511029_5
+  - first:
+      213: 3968853967826753107
+    second: KakaoTalk_20261201_162511029_6
+  - first:
+      213: -156092880732263121
+    second: KakaoTalk_20261201_162511029_7
+  - first:
+      213: -7663876087182996303
+    second: KakaoTalk_20261201_162511029_8
+  - first:
+      213: -7224969916012395515
+    second: KakaoTalk_20261201_162511029_9
+  - first:
+      213: 4006423393261852736
+    second: KakaoTalk_20261201_162511029_10
+  - first:
+      213: -6229535884988880245
+    second: KakaoTalk_20261201_162511029_11
+  - first:
+      213: -6468457757292128308
+    second: KakaoTalk_20261201_162511029_12
+  - first:
+      213: -8532861127030276622
+    second: KakaoTalk_20261201_162511029_13
+  - first:
+      213: 8917603572388760351
+    second: KakaoTalk_20261201_162511029_14
+  - first:
+      213: -854288692717003363
+    second: KakaoTalk_20261201_162511029_15
+  - first:
+      213: 1124026422349435239
+    second: KakaoTalk_20261201_162511029_16
+  - first:
+      213: 2048115502123242364
+    second: KakaoTalk_20261201_162511029_17
+  - first:
+      213: 4618328800242665981
+    second: KakaoTalk_20261201_162511029_18
+  - first:
+      213: 3483667445020734966
+    second: KakaoTalk_20261201_162511029_19
+  - first:
+      213: 903541256524134180
+    second: KakaoTalk_20261201_162511029_20
+  - first:
+      213: 7214757081558055490
+    second: KakaoTalk_20261201_162511029_21
+  - first:
+      213: 4065953391439214039
+    second: KakaoTalk_20261201_162511029_22
+  - first:
+      213: 4210655821438796028
+    second: KakaoTalk_20261201_162511029_23
+  - first:
+      213: 231121125770482680
+    second: KakaoTalk_20261201_162511029_24
+  - first:
+      213: -7243860699171942530
+    second: KakaoTalk_20261201_162511029_25
+  - first:
+      213: 6150053979321076207
+    second: KakaoTalk_20261201_162511029_26
+  - first:
+      213: 169849732406542335
+    second: KakaoTalk_20261201_162511029_27
+  - first:
+      213: 5075864402244596987
+    second: KakaoTalk_20261201_162511029_28
+  - first:
+      213: -7640049225840678454
+    second: KakaoTalk_20261201_162511029_29
+  - first:
+      213: -6691702871175281361
+    second: KakaoTalk_20261201_162511029_30
+  - first:
+      213: 5113444527961645885
+    second: KakaoTalk_20261201_162511029_31
+  - first:
+      213: 7171941754757715946
+    second: KakaoTalk_20261201_162511029_32
+  - first:
+      213: -5996356556115100465
+    second: KakaoTalk_20261201_162511029_33
+  - first:
+      213: 2530914694581065861
+    second: KakaoTalk_20261201_162511029_34
+  - first:
+      213: -4509844074486670468
+    second: KakaoTalk_20261201_162511029_35
+  - first:
+      213: 3252130349380755267
+    second: KakaoTalk_20261201_162511029_36
+  - first:
+      213: 1368971720980145265
+    second: KakaoTalk_20261201_162511029_37
+  - first:
+      213: 7994645589204148516
+    second: KakaoTalk_20261201_162511029_38
+  - first:
+      213: -5289548024179433978
+    second: KakaoTalk_20261201_162511029_39
+  - first:
+      213: -8542306195210365862
+    second: KakaoTalk_20261201_162511029_40
+  - first:
+      213: -1985921978971585120
+    second: KakaoTalk_20261201_162511029_41
+  - first:
+      213: -2880992729619900822
+    second: KakaoTalk_20261201_162511029_42
+  - first:
+      213: -2385840473084439318
+    second: KakaoTalk_20261201_162511029_43
+  - first:
+      213: 1348773578905587127
+    second: KakaoTalk_20261201_162511029_44
+  - first:
+      213: 5649663684603465776
+    second: KakaoTalk_20261201_162511029_45
+  - first:
+      213: 207357171632238821
+    second: KakaoTalk_20261201_162511029_46
+  - first:
+      213: 3728621444477650288
+    second: KakaoTalk_20261201_162511029_47
+  - first:
+      213: 6258040580996640176
+    second: KakaoTalk_20261201_162511029_48
+  - first:
+      213: 4639952977274284961
+    second: KakaoTalk_20261201_162511029_49
+  - first:
+      213: -5981056483292955992
+    second: KakaoTalk_20261201_162511029_50
+  - first:
+      213: 3166144945797847297
+    second: KakaoTalk_20261201_162511029_51
+  - first:
+      213: -1858147138603410658
+    second: KakaoTalk_20261201_162511029_52
+  - first:
+      213: 7782914895834710498
+    second: KakaoTalk_20261201_162511029_53
+  - first:
+      213: -8251660621570075958
+    second: KakaoTalk_20261201_162511029_54
+  - first:
+      213: -7761652539532207310
+    second: KakaoTalk_20261201_162511029_55
+  - first:
+      213: -4021230681744830971
+    second: KakaoTalk_20261201_162511029_56
+  - first:
+      213: 5426826470168350242
+    second: KakaoTalk_20261201_162511029_57
+  - first:
+      213: 295981368181864775
+    second: KakaoTalk_20261201_162511029_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 335
+        width: 548
+        height: 430
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 274, y: -9}
+        - {x: 274, y: 108}
+        - {x: 135, y: 214}
+        - {x: -274, y: 214}
+        - {x: -274, y: -147}
+        - {x: -160, y: -215}
+        - {x: -14, y: -215}
+        - {x: 149, y: -110}
+        - {x: 182.1579, y: -164}
+        - {x: 211.71074, y: -164}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e2de5f3c1248b010800000000000000
+      internalID: 1204785589411304167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kigung2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 430
+        width: 44
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d34466ef4f86b390800000000000000
+      internalID: -7802891731042286633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kidung5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 48
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e0d9b8357d0c4b50800000000000000
+      internalID: 6578647952795488488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_3
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 307
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71ff3b5ab59e508b0800000000000000
+      internalID: -5186482816015925481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_4
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 289
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0b097d4ee2e83dc0800000000000000
+      internalID: -3658925184108655857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_5
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 298
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bd56866caef0c650800000000000000
+      internalID: 6251276299198160310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_6
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 311
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35696b5e7a3341730800000000000000
+      internalID: 3968853967826753107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_7
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 287
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2d6cfb1a5275ddf0800000000000000
+      internalID: -156092880732263121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: door
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 146
+        width: 241
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -76.5, y: -100.5}
+        - {x: -77.5, y: 13.5}
+        - {x: -105.5, y: 12.5}
+        - {x: -107.5, y: -101.5}
+      - - {x: 75.5, y: -103.5}
+        - {x: 107.5, y: -103.5}
+        - {x: 106.5, y: 16.5}
+        - {x: 76.5, y: 15.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bcc8dcbd4174a590800000000000000
+      internalID: -7663876087182996303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kidung1
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 431
+        width: 43
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50482331420cbbb90800000000000000
+      internalID: -7224969916012395515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_10
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 271
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 048103769dca99730800000000000000
+      internalID: 4006423393261852736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_11
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 276
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8a60bb3e1e3c89a0800000000000000
+      internalID: -6229535884988880245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_12
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 269
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc79bfbe0fb6b36a0800000000000000
+      internalID: -6468457757292128308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_13
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 266
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fdfe959300359980800000000000000
+      internalID: -8532861127030276622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_14
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 267
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1b8cfb9331b1cb70800000000000000
+      internalID: 8917603572388760351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_15
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 239
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9d58fec5f4f424f0800000000000000
+      internalID: -854288692717003363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_16
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 246
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7619a466318599f00800000000000000
+      internalID: 1124026422349435239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_17
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 241
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c73d603a23e5c6c10800000000000000
+      internalID: 2048115502123242364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_18
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 244
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df98b6a2399971040800000000000000
+      internalID: 4618328800242665981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KakaoTalk_20261201_162511029_19
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 248
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f5bd008519785030800000000000000
+      internalID: 3483667445020734966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chair
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 57
+        width: 36
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427f7035cf50a8c00800000000000000
+      internalID: 903541256524134180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chair2
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 57
+        width: 37
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24a700b1757ff1460800000000000000
+      internalID: 7214757081558055490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunsu
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 143
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf04a4c19214f6a30800000000000000
+      internalID: 4210655821438796028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunsu2
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 143
+        width: 40
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f353a9707b153300800000000000000
+      internalID: 231121125770482680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunsu4
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 143
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7f817fd213a87b90800000000000000
+      internalID: -7243860699171942530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose1
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 101
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff79458e6d6b5200800000000000000
+      internalID: 169849732406542335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bunsu3
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 47
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b52db55b0d961c0800000000000000
+      internalID: -4509844074486670468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bigPlant
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 71
+        width: 80
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34f5b1e7253e12d20800000000000000
+      internalID: 3252130349380755267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bigPlant3
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 71
+        width: 80
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 174a390f6809ff210800000000000000
+      internalID: 1368971720980145265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower1
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 50
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e0f4ccbf3ea0e200800000000000000
+      internalID: 207357171632238821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallPlant
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aab6c341d40ffca0800000000000000
+      internalID: -5981056483292955992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallPlant2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 31
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 109dda1ad0860fb20800000000000000
+      internalID: 3166144945797847297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose2
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 61
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1b9227b5098636e0800000000000000
+      internalID: -1858147138603410658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower2
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 50
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac29c3442663c7d80800000000000000
+      internalID: -8251660621570075958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallPlant3
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 4
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23b9c276322194490800000000000000
+      internalID: -7761652539532207310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smallPlant4
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 3
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50e82b61008b138c0800000000000000
+      internalID: -4021230681744830971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bigPlant2
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 0
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22e421c0ce5ff4b40800000000000000
+      internalID: 5426826470168350242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bigPlant4
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 0
+        width: 80
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7493d967c798b1400800000000000000
+      internalID: 295981368181864775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kidung3
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 432
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b9fb9417e055f419a5ed89763d5a69
+      internalID: -121448385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kidung4
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 432
+        width: 49
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c89367f772dd9d4faafd802347db6f7
+      internalID: 1537734337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_kidung
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 288
+        width: 39
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de571f29c6ecf3045a77f5e65769c824
+      internalID: 359912641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_kidung2
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 288
+        width: 38
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30650c1e8baf2844994a14f239344ecf
+      internalID: 1626730897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose3
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 98
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9f1854b2f2b5a64cbf72d10822f6431
+      internalID: -303823804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rose4
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 54
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d2e6386946ae7b4682ec60665d8f496
+      internalID: -1005729226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower3
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 100
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f40446467c120d8448f68ab1174a9f89
+      internalID: 1360186177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower4
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 101
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf32ac514efd2b43942e5e6837602df
+      internalID: -379062884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kidung6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 240
+        width: 47
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a53c7f936b34f334f9c302920d174dd1
+      internalID: 482815391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kidung7
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 240
+        width: 49
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49bdead92a5e7cc4d8ef0fcd1ea6572a
+      internalID: 1767437414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kidung8
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 240
+        width: 47
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0c8b442911a9124ea27c296c5cef68f
+      internalID: -106904294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chair3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 193
+        width: 143
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8de99f16e9d4b44dbf68cc9be922196
+      internalID: 664111528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree_up
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 383
+        width: 548
+        height: 382
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: -274, y: 191}
+        - {x: -274, y: -28}
+        - {x: -263, y: -71}
+        - {x: -240, y: -76}
+        - {x: -222, y: -153}
+        - {x: -202, y: -158}
+        - {x: 138, y: -141}
+        - {x: 168, y: -187}
+        - {x: 202, y: -187}
+        - {x: 274, y: 1}
+        - {x: 274, y: 83}
+        - {x: 170, y: 191}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 594e8a6d4c0ada94f9ecde5a754be795
+      internalID: -1263989215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f130216030f61cf419cc9a23828b248f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KakaoTalk_20261201_162511029_0: 1204785589411304167
+      KakaoTalk_20261201_162511029_10: 4006423393261852736
+      KakaoTalk_20261201_162511029_11: -6229535884988880245
+      KakaoTalk_20261201_162511029_12: -6468457757292128308
+      KakaoTalk_20261201_162511029_13: -8532861127030276622
+      KakaoTalk_20261201_162511029_14: 8917603572388760351
+      KakaoTalk_20261201_162511029_15: -854288692717003363
+      KakaoTalk_20261201_162511029_16: 1124026422349435239
+      KakaoTalk_20261201_162511029_17: 2048115502123242364
+      KakaoTalk_20261201_162511029_18: 4618328800242665981
+      KakaoTalk_20261201_162511029_19: 3483667445020734966
+      KakaoTalk_20261201_162511029_22: 4065953391439214039
+      KakaoTalk_20261201_162511029_26: 6150053979321076207
+      KakaoTalk_20261201_162511029_28: 5075864402244596987
+      KakaoTalk_20261201_162511029_29: -7640049225840678454
+      KakaoTalk_20261201_162511029_3: -5186482816015925481
+      KakaoTalk_20261201_162511029_30: -6691702871175281361
+      KakaoTalk_20261201_162511029_31: 5113444527961645885
+      KakaoTalk_20261201_162511029_32: 7171941754757715946
+      KakaoTalk_20261201_162511029_33: -5996356556115100465
+      KakaoTalk_20261201_162511029_34: 2530914694581065861
+      KakaoTalk_20261201_162511029_38: 7994645589204148516
+      KakaoTalk_20261201_162511029_39: -5289548024179433978
+      KakaoTalk_20261201_162511029_4: -3658925184108655857
+      KakaoTalk_20261201_162511029_40: -8542306195210365862
+      KakaoTalk_20261201_162511029_41: -1985921978971585120
+      KakaoTalk_20261201_162511029_42: -2880992729619900822
+      KakaoTalk_20261201_162511029_43: -2385840473084439318
+      KakaoTalk_20261201_162511029_44: 1348773578905587127
+      KakaoTalk_20261201_162511029_45: 5649663684603465776
+      KakaoTalk_20261201_162511029_47: 3728621444477650288
+      KakaoTalk_20261201_162511029_48: 6258040580996640176
+      KakaoTalk_20261201_162511029_49: 4639952977274284961
+      KakaoTalk_20261201_162511029_5: 6251276299198160310
+      KakaoTalk_20261201_162511029_53: 7782914895834710498
+      KakaoTalk_20261201_162511029_6: 3968853967826753107
+      KakaoTalk_20261201_162511029_7: -156092880732263121
+      bigPlant: 3252130349380755267
+      bigPlant2: 5426826470168350242
+      bigPlant3: 1368971720980145265
+      bigPlant4: 295981368181864775
+      big_kidung: 359912641
+      big_kidung2: 1626730897
+      bunsu: 4210655821438796028
+      bunsu2: 231121125770482680
+      bunsu3: -4509844074486670468
+      bunsu4: -7243860699171942530
+      chair: 903541256524134180
+      chair2: 7214757081558055490
+      chair3: 664111528
+      door: -7663876087182996303
+      flower1: 207357171632238821
+      flower2: -8251660621570075958
+      flower3: 1360186177
+      flower4: -379062884
+      kidung1: -7224969916012395515
+      kidung3: -121448385
+      kidung4: 1537734337
+      kidung5: 6578647952795488488
+      kidung6: 482815391
+      kidung7: 1767437414
+      kidung8: -106904294
+      kigung2: -7802891731042286633
+      rose1: 169849732406542335
+      rose2: -1858147138603410658
+      rose3: -303823804
+      rose4: -1005729226
+      smallPlant: -5981056483292955992
+      smallPlant2: 3166144945797847297
+      smallPlant3: -7761652539532207310
+      smallPlant4: -4021230681744830971
+      tree_up: -1263989215
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

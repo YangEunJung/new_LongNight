@@ -40,16 +40,19 @@ public class MistyBasicSkillExecutor : SkillExecutor
 
         musicStart = false;
         isExploding = false;
+
+        // 추가 
+        firstTime = 7f;
     }
     public override void Activate()
     {
         base.Activate();
-        Debug.Log("미스티 기본 스킬 on");
+        //Debug.Log("미스티 기본 스킬 on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("미스티 기본 스킬 off");
+        //Debug.Log("미스티 기본 스킬 off");
         base.Deactivate();
 
         // 굳어버린 상태 강제 초기화를 위해 추가
@@ -177,7 +180,7 @@ public class MistyBasicSkillExecutor : SkillExecutor
         isExploding = true;
         musicStart = false;
         musicTimer = 0;
-        Debug.Log("악보 완성");
+        //Debug.Log("악보 완성");
 
         // 1. 활성화된 음표들의 위치 수집
         Vector2[] points = new Vector2[activeNotes.Count];
@@ -233,7 +236,7 @@ public class MistyBasicSkillExecutor : SkillExecutor
             lineRenderer.positionCount = 0;
         positionIndex = 0;
 
-        Debug.Log("악보 초기화");
+        //Debug.Log("악보 초기화");
     }
 
     // 지속시간 증가

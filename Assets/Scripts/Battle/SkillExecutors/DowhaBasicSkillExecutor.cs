@@ -13,6 +13,7 @@ public class DowhaBasicSkillExecutor: SkillExecutor
         prefabID = 1;
         damage = base.owner.currentPower;
         speed = 150;
+        count = 2; // 추가
 
         Batch();
     }
@@ -20,17 +21,23 @@ public class DowhaBasicSkillExecutor: SkillExecutor
     {
         base.Activate();
         //Init();
-        Debug.Log("도화 기본 스킬 on");
+        //Debug.Log("도화 기본 스킬 on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("도화 기본 스킬 off");
+        //Debug.Log("도화 기본 스킬 off");
         base.Deactivate();
     }
 
     public void Batch()
     {
+        // 칼의 개수가 제대로 정리되지 않아서 추가
+        for (int i = count; i < transform.childCount; i++)
+        {
+            transform.GetChild(i).gameObject.SetActive(false);
+        }
+
         for (int i = 0; i < count; i++)
         {
             Transform blade;
@@ -44,13 +51,17 @@ public class DowhaBasicSkillExecutor: SkillExecutor
                 blade = BattleSession.instance.pool.Get(prefabID).transform;
                 blade.parent = transform;
             }
+            blade.gameObject.SetActive(true); // 추가
 
-            float angle = 360 * i / count;
+
+            float angle = 360f * i / count;
             blade.localPosition = Quaternion.Euler(0, 0, angle) * Vector3.up * 2f;
             blade.localRotation = Quaternion.Euler(0, 0, angle + 45);
 
             blade.GetComponent<Bullet>().Init(damage, -100, Vector3.zero);
         }
+
+        
     }
 
     void Update()

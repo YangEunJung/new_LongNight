@@ -9,6 +9,9 @@ public class CharacterRuntimeState
     public float currentSpeed;
     public float currentPower;
 
+    // 보스전을 위해 추가: 일시적으로 속도가 느려진 경우 이전 속도를 저장함.
+    public float beforeSpeed;
+
     [Header("Flag")]
     public bool isDead;
 
@@ -23,6 +26,9 @@ public class CharacterRuntimeState
         currentSpeed = originCharacterData.originSpeed;
         currentPower = originCharacterData.originPower;
         isDead = false;
+
+        // 보스전을 위해 추가:
+        beforeSpeed = currentSpeed;
 
         // 2. 스킬 초기화
         skills = new SkillRuntimeState[originCharacterData.skillCount];
