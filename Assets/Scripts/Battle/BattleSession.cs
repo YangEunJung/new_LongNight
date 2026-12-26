@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting.Dependencies.NCalc;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -55,6 +56,7 @@ public class BattleSession : MonoBehaviour
     public GameObject escUI; // 추가
     public SkillCoolTimeIcon skillCoolTimeUI; // 추가
     public GameObject Spawner; // 추가
+    public ActiveSkillCoolTimeIcon[] activeSkillCoolIcons; // 인스펙터 상에서 추가, 아이콘 옆의 아이콘
 
     [Header("UI")]
     public GameObject timeText; // 시간초
@@ -72,6 +74,8 @@ public class BattleSession : MonoBehaviour
     // 팀 데이터를 받도록 수정함 이에 맞게 UI도 수정할 필요가 있다.
     public void BattleStart(TeamMaker.Team team)
     {
+        DeactivateAllSkillExecutors(); // 추가
+
         // 보스전을 위한 UI 오브젝트 추가
         if (!GameManager.instance.isBossBattle)
         {
@@ -153,16 +157,21 @@ public class BattleSession : MonoBehaviour
         activeCharacterController.isDashing = false;
         activeCharacterController.isBeingPulled = false;
 
+        
 
         InitAllSkillExecutors();
 
         GetSkillExecutors();
 
         ApplyCurrentSlot();
-
         BackSkillActive(); // 추가
 
         hud.Icon_Init(); // 추가
+
+        
+
+        RefreshActiveSkillIcon();
+        RefreshTeamActiveIcons();
 
 
         // 보스전을 위한 추가
@@ -209,7 +218,14 @@ public class BattleSession : MonoBehaviour
         //    Time.timeScale = 0;
         //    escUI.gameObject.SetActive(true);
         //}
-            
+        
+        // 쿨타임 관련 추가
+        foreach (SkillExecutor skill in skillExecutors)
+        {
+            if (skill == null) continue;
+
+            skill.TickCooldown(Time.deltaTime);
+        }
     }
 
     // 팀에 포함된 캐릭터의 SkillExecutor만을 변수에 담는 내용의 함수
@@ -255,7 +271,7 @@ public class BattleSession : MonoBehaviour
 
             if (owner == null ||  skill == null)
             {
-                Debug.LogWarning($"Executor 초기화 실패. SkillID: {executor.skillID}");
+                //Debug.LogWarning($"Executor 초기화 실패. SkillID: {executor.skillID}");
                 continue;
             }
             executor.Init(owner, skill);
@@ -274,13 +290,32 @@ public class BattleSession : MonoBehaviour
 
                 if (owner == null || skill == null)
                 {
-                    Debug.LogWarning($"Executor 초기화 실패. SkillID: {executor.skillID}");
+                    //Debug.LogWarning($"Executor 초기화 실패. SkillID: {executor.skillID}");
                     continue;
                 }
                 executor.Init(owner, skill);
                 executor.Deactivate();
             }
         }
+    }
+
+    // 모든 스킬 시행자 정리하는 함수 추가
+    public void DeactivateAllSkillExecutors()
+    {
+        foreach (SkillExecutor executor in allExecutors)
+        {
+            if (executor == null) continue;
+            executor.Deactivate();
+        }
+
+        foreach (SkillExecutor executor in allBackExecutors)
+        {
+            if (executor == null) continue;
+            executor.Deactivate();
+        }
+
+        currentExecutor.Clear();
+        backExecutor = null;
     }
 
     void FindOwnerAndSkillByID(int skillID, out CharacterRuntimeState owner, out SkillRuntimeState skill)
@@ -570,8 +605,18 @@ public class BattleSession : MonoBehaviour
 
         SkillExecutor activeSkill = null;
 
+        //Debug.Log($"skillCoolTimeUI null: {skillCoolTimeUI == null}");
+        //Debug.Log($"currentExecutor 수: {currentExecutor.Count}");
+        //Debug.Log($"아이콘 배열 null: {activeSkillCoolIcons == null}");
+
         foreach (SkillExecutor skill in currentExecutor)
         {
+            //Debug.Log(
+            //    $"SkillID: {skill.skillID}, " +
+            //    $"액티브 여부: {skill.skillState.originSkillData.isActiveSkill}"
+            //);
+
+
             if (skill.skillState.originSkillData.isActiveSkill)
             {
                 activeSkill = skill;
@@ -582,8 +627,60 @@ public class BattleSession : MonoBehaviour
         if (activeSkill != null)
         {
             skillCoolTimeUI.Init(activeSkill);
+
+            // 추가
+            int i = currentSlotNum;
+
+            if (hud != null && hud.icons != null &&
+                i >= 0 && i < hud.icons.Length &&
+                hud.icons[i] != null &&
+                hud.icons[i].activeIcon != null)
+            {
+                hud.icons[i].activeIcon.Init(activeSkill);
+            }
+            else
+            {
+                Debug.LogWarning($"아이콘 연결 실패: 슬롯 {i}");
+            }
+
+
         }
         else skillCoolTimeUI.gameObject.SetActive(false);
+    }
+
+    // 반신반의한 상태로 액티브 아이콘 관련 추가
+    public void RefreshTeamActiveIcons()
+    {
+        for (int i = 0; i < teamRuntimeState.Length; i++)
+        {
+            if (i >= hud.icons.Length || hud.icons[i] == null)
+                continue;
+
+            ActiveSkillCoolTimeIcon icon = hud.icons[i].activeIcon;
+            if (icon == null) continue;
+
+            CharacterRuntimeState character = teamRuntimeState[i];
+            SkillExecutor activeSkill = null;
+
+            if (character != null)
+            {
+                foreach (SkillRuntimeState skill in character.skills)
+                {
+                    if (skill == null || !skill.isActive) continue;
+                    if (!skill.originSkillData.isActiveSkill) continue;
+
+                    activeSkill = FindExecutorBySkillID(
+                        skill.originSkillData.skillID
+                    );
+                    break;
+                }
+            }
+
+            if (activeSkill != null)
+                icon.Init(activeSkill);
+            else
+                icon.Clear();
+        }
     }
 
 
@@ -665,6 +762,7 @@ public class BattleSession : MonoBehaviour
         isEnd = false;
 
         pool.ClearAllObjects();
+        DeactivateAllSkillExecutors(); // 추가
 
         // 보스전을 위한 추가
         if (GameManager.instance.isBossBattle)
@@ -687,6 +785,7 @@ public class BattleSession : MonoBehaviour
         GameManager.instance.isBattle = false;
         GameManager.instance.StartStory();
         pool.ClearAllObjects();
+        DeactivateAllSkillExecutors(); // 추가
     }
 
     // 모든 팀원 전멸 시 게임 오버

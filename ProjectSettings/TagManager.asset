@@ -8,6 +8,7 @@ TagManager:
   - bullet
   - area
   - music
+  - shield
   layers:
   - Default
   - TransparentFX

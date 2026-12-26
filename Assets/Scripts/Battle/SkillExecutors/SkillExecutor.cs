@@ -11,6 +11,9 @@ public class SkillExecutor : MonoBehaviour
 
     public float maxCoolTime; // 추가
     public float timer; // 추가, 쿨타임 타이머
+    public bool isCoolDown; // 추가
+
+    protected virtual bool CanTickCooldown => true; // 추가
 
     public virtual void Init(CharacterRuntimeState owner, SkillRuntimeState skillState)
     {
@@ -43,6 +46,19 @@ public class SkillExecutor : MonoBehaviour
     public virtual void ApplyStats()
     {
 
+    }
+
+    public virtual void TickCooldown(float deltaTime)
+    {
+        if (!isCoolDown || !CanTickCooldown) return;
+
+        timer = Mathf.Max(0f, timer - deltaTime);
+
+        if (timer <= 0f)
+        {
+            timer = 0f;
+            isCoolDown = false;
+        }
     }
 
 }

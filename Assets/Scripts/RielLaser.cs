@@ -71,6 +71,14 @@ public class RielLaser : MonoBehaviour
         if (!collision.CompareTag("Player")) return;
         if (BattleSession.instance.activeCharacterController == null) return;
 
+        // 미스티 쉴드 관련 추가
+        foreach (SkillExecutor skill in BattleSession.instance.currentExecutor)
+        {
+            if (skill is MistyPlusSkillExecutor misty && misty.onDdang)
+            {
+                return;
+            }
+        }
 
         BossBattleController.instance.UpSleepStack();
     }
@@ -112,6 +120,10 @@ public class RielLaser : MonoBehaviour
         if (BattleSession.instance.activeCharacterController == null) return;
 
         //Debug.Log("충돌중, 피격");
+
+        // 추가
+        //if (!BattleSession.instance.activeCharacterController.)
+
         BattleSession.instance.activeCharacterController.currentState.currentHp -=  3f * Time.deltaTime;
     }
 

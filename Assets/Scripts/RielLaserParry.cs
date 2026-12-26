@@ -48,6 +48,9 @@ public class RielLaserParry : Interactable
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        Debug.Log($"충돌 대상: {collision.name}, 태그: {collision.tag}");
+        Debug.Log($"패링 상태: {BossBattleController.instance.successParry}");
+
         if (!collision.CompareTag("Player")) return;
 
         var character = BattleSession.instance.activeCharacterController;
@@ -55,6 +58,7 @@ public class RielLaserParry : Interactable
         if (character == null) return;
 
         if (BossBattleController.instance.successParry) return;
+
 
         character.currentState.currentHp -= character.currentState.originCharacterData.maxHealth * 0.5f;
     }

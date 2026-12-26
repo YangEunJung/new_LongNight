@@ -14,6 +14,10 @@ public class GuideManager : MonoBehaviour
     public Button left; //33
     public Button right; //44
 
+    // 추가
+    public Sprite[] interactionGuideList;
+    Sprite[] currentList;
+
     private void Awake()
     {
         index = 0;
@@ -49,14 +53,13 @@ public class GuideManager : MonoBehaviour
 
     public void RightButton()
     {
-        if (index >= list.Length - 1)
-        {
+        // 수정
+        if (currentList == null || index >= currentList.Length - 1)
             return;
-        }
 
         index += 1;
-        index = Mathf.Min(index, list.Length);
-        image.sprite = list[index];
+        index = Mathf.Min(index, currentList.Length);
+        image.sprite = currentList[index];
 
         UpdateButtonState();
     }
@@ -68,12 +71,34 @@ public class GuideManager : MonoBehaviour
 
     public void ShowPopup()
     {
-        gameObject.SetActive (true);
+        //gameObject.SetActive (true);
+
+        // 추가
+        OpenGuide(list);
+    }
+
+    // 추가
+    public void ShowInteractionGuide()
+    {
+        OpenGuide(interactionGuideList);
     }
 
     void UpdateButtonState()
     {
         left.interactable = index > 0;
-        right.interactable = index < list.Length - 1;
+        right.interactable = currentList != null && index < currentList.Length - 1;
+    }
+
+    // 추가
+    void OpenGuide(Sprite[] guideList)
+    {
+        if (guideList == null || guideList.Length == 0) return;
+
+        currentList = guideList;
+        index = 0;
+        image.sprite = currentList[index];
+
+        UpdateButtonState();
+        gameObject.SetActive(true);
     }
 }

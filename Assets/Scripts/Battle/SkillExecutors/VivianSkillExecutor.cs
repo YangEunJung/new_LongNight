@@ -38,12 +38,12 @@ public class VivianSkillExecutor : SkillExecutor
     public override void Activate()
     {
         base.Activate();
-        Debug.Log("비비안 스킬 on");
+        //Debug.Log("비비안 스킬 on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("비비안 스킬 off");
+        //Debug.Log("비비안 스킬 off");
 
         StopAllCoroutines();
 

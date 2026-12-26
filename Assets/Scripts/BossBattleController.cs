@@ -911,6 +911,8 @@ public class BossBattleController : MonoBehaviour
         blackOutBefore.color = color_zero;
         blackOutEffect.color = color_zero;
         BattleSession.instance.HideGoodNightEffect();
+        curtain.color = color_zero;
+        awakenCut.color = color_zero;
 
         currentWhiteHoll = null;
 
@@ -1038,6 +1040,8 @@ public class BossBattleController : MonoBehaviour
 
         blackOutBefore.color = color_zero;
         blackOutEffect.color = color_zero;
+        curtain.color = color_zero;
+        awakenCut.color = color_zero;
 
         if (currentBlackHoll != null)
             currentBlackHoll.gameObject.SetActive(false);

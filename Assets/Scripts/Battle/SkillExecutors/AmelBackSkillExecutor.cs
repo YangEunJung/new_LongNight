@@ -13,7 +13,7 @@ public class AmelBackSkillExecutor : SkillExecutor
     public override void Activate()
     {
         base.Activate();
-        Debug.Log("¾Æ¸á ¹é ½ºÅ³ on");
+        //Debug.Log("¾Æ¸á ¹é ½ºÅ³ on");
 
         foreach (SkillExecutor ex in BattleSession.instance.skillExecutors)
         {
@@ -26,7 +26,7 @@ public class AmelBackSkillExecutor : SkillExecutor
 
     public override void Deactivate()
     {
-        Debug.Log("¾Æ¸á ¹é ½ºÅ³ off");
+        //Debug.Log("¾Æ¸á ¹é ½ºÅ³ off");
         base.Deactivate();
     }
 

@@ -9,6 +9,8 @@ public class BossRielBlackHoll : MonoBehaviour
 
     WaitForFixedUpdate wait;
 
+    ActiveCharacterController pulledCharacter; // 추가
+
     private void Awake()
     {
         col = GetComponent<Collider2D>();
@@ -34,6 +36,8 @@ public class BossRielBlackHoll : MonoBehaviour
         c.SetIsBeingPulled(true);
         Rigidbody2D player = c.GetComponent<Rigidbody2D>();
 
+        pulledCharacter = c; // 추가
+
         while (Vector2.Distance(player.position, transform.position) > 0.05f){
             Vector2 nextPosition = Vector2.MoveTowards(player.position, transform.position, pullSpeed * Time.fixedDeltaTime);
 
@@ -45,6 +49,22 @@ public class BossRielBlackHoll : MonoBehaviour
         BossBattleController.instance.ActiveWhiteHoll();
 
         c.SetIsBeingPulled(false);
+        pulledCharacter = null; // 추가
+        isPulling = false;
+    }
+
+
+    // 추가
+    private void OnDisable()
+    {
+        StopAllCoroutines();
+
+        if (pulledCharacter != null)
+        {
+            pulledCharacter.SetIsBeingPulled(false);
+            pulledCharacter = null;
+        }
+
         isPulling = false;
     }
 }

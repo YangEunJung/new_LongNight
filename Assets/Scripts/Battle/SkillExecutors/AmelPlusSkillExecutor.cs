@@ -25,17 +25,19 @@ public class AmelPlusSkillExecutor : SkillExecutor
     {
         base.Init(owner, skillState);
         prefabID = 9;
-        damage = owner.currentPower; 
+        damage = owner.currentPower;
+
+        goodCardLuck = 20; // 추가
     }
     public override void Activate()
     {
         base.Activate();
-        Debug.Log("아멜 증강 스킬 on");
+        //Debug.Log("아멜 증강 스킬 on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("아멜 증강 스킬 off");
+        //Debug.Log("아멜 증강 스킬 off");
         base.Deactivate();
     }
 

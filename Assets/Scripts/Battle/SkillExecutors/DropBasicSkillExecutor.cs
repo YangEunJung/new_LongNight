@@ -28,16 +28,18 @@ public class DropBasicSkillExecutor : SkillExecutor
         prefabID = 5;
         damage = base.owner.currentPower;
         speed = 0.4f;
+
+        ballSpeed = 13; // 추가
     }
     public override void Activate()
     {
         base.Activate();
-        Debug.Log("드롭 기본 스킬 on");
+        //Debug.Log("드롭 기본 스킬 on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("드롭 기본 스킬 off");
+        //Debug.Log("드롭 기본 스킬 off");
         base.Deactivate();
 
         // 1. 굳어버린 상태 강제 초기화

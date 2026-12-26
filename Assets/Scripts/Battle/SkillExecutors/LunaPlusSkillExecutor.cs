@@ -5,7 +5,7 @@ using UnityEngine.UI;
 
 public class LunaPlusSkillExecutor : SkillExecutor
 {
-    public bool isCoolDown; // 쿨타임 중인가?
+    //public bool isCoolDown; // 쿨타임 중인가?
     //public float maxCoolTime; // 발동에 필요한 쿨타임, 레벨업에 따라 달라지는 값.
     //public float cooldownTimer; // 쿨타임을 재는 타이머
 
@@ -21,6 +21,8 @@ public class LunaPlusSkillExecutor : SkillExecutor
     // public Image chargeGaugeImage;    // 채워질 게이지 이미지 (Fill)
 
     public ActiveCharacterController character;
+
+    protected override bool CanTickCooldown => !isCharge;
 
     public override void Init(CharacterRuntimeState owner, SkillRuntimeState skillState)
     {
@@ -47,12 +49,12 @@ public class LunaPlusSkillExecutor : SkillExecutor
     public override void Activate()
     {
         base.Activate();
-        Debug.Log("루나 증강 스킬 on");
+        //Debug.Log("루나 증강 스킬 on");
     }
 
     public override void Deactivate()
     {
-        Debug.Log("루나 증강 스킬 off");
+        //Debug.Log("루나 증강 스킬 off");
         base.Deactivate();
 
         if (isCharge)
@@ -73,15 +75,15 @@ public class LunaPlusSkillExecutor : SkillExecutor
         if (!BattleSession.instance.isLive) return;
 
         // 쿨타임 타이머 로직
-        if (!isCharge && isCoolDown)
-        {
-            timer -= Time.deltaTime;
-            if (timer <= 0)
-            {
-                timer = 0;
-                isCoolDown = false;
-            }
-        }
+        //if (!isCharge && isCoolDown)
+        //{
+        //    timer -= Time.deltaTime;
+        //    if (timer <= 0)
+        //    {
+        //        timer = 0;
+        //        isCoolDown = false;
+        //    }
+        //}
 
         if (!isCoolDown)
         {

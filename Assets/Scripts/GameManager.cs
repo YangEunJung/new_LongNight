@@ -251,6 +251,10 @@ public class GameManager : MonoBehaviour
         {
             Guide.ShowPopup();
         }
+        else if (currentQuest == Quest.Chapter6_0)
+        {
+            Guide.ShowInteractionGuide();
+        }
 
         if (currentQuest == Quest.Chapter6_0 || currentQuest == Quest.Chapter6_1)
         {

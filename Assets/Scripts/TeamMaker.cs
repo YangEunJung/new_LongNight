@@ -158,6 +158,12 @@ public class TeamMaker : MonoBehaviour
     {
         // 1. result에 UI 전용 배열을 저장함
         BuildResultTeam();
+        //Debug.Log($"퀘스트: {GameManager.instance.currentQuest}");
+        //Debug.Log($"전방 인원: {result.front.Length}");
+        //Debug.Log($"프리즘 포함: {IsContainPrism()}");
+
+        //foreach (CharacterData c in result.front)
+        //    Debug.Log($"편성: {c.character}");
 
         if (result.front.Length == 0)
         {

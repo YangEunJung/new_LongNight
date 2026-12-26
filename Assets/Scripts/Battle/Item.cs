@@ -40,5 +40,6 @@ public class Item : MonoBehaviour
 
         skill.LevelUp();
         BattleSession.instance.ApplyCurrentSlot(); // Ãß°¡
+        BattleSession.instance.RefreshTeamActiveIcons(); // new
     }
 }
